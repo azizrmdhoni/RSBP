@@ -1,0 +1,1590 @@
+﻿graphName, nodeCount, relationshipCount
+"fp2_layanan_rs", 3619, 180545
+id, rumah_sakit, keluasan_layanan
+"3276017", "RS Umum Sentra Medika", 299
+"3573022", "RS Tk. II Dr. Soepraoen", 299
+"3573011", "RS Umum Daerah Dr. Saiful Anwar", 291
+"3404015", "RSUP Dr. Sardjito", 289
+"3374010", "RS Umum Pusat Dr. Kariadi", 281
+"1371464", "RS. Universitas Andalas", 274
+"1371010", "RSUP Dr. M. Djamil", 267
+"3172915", "Rumah Sakit Primaya", 263
+"3579003", "RS Bhayangkara Hasta Brata Batu", 261
+"1275911", "RS Umum Siloam Dhirga Surya", 260
+"3172126", "RS Umum Daerah Pasar Rebo", 260
+"1805045", "RS Umum Harapan Bunda", 251
+"3275013", "RS Umum Daerah dr. Chasbullah Abdulmadjid", 246
+"3578086", "RS Primasatya Husada Citra (PHC) Surabaya", 243
+"7171013", "RSUP Prof. Dr. R. D. Kandou", 243
+proyeksi, simpul, relasi_berarah
+"fp2_kemiripan_rs", 3288, 28464
+rumah_sakit, rumah_sakit_mirip, jaccard
+"RS Gigi dan Mulut Universitas Andalas", "RS Gigi Dan Mulut YARSI", 1.0
+"RS Gunung Manik", "RS Ibu dan Anak Buah Delima", 1.0
+"RS Ibu dan Anak Melati Children Hospital", "RS Ibu dan Anak Malebu Husada", 1.0
+"RS Pratama Bilabanggai Buko Selatan", "RS Pratama dr. Abdul Chalik Masulili", 1.0
+"RS Selaras", "RS Ibu dan Anak Bunda Sejahtera", 1.0
+"RS Umum Abdhi Famili", "RS Ibu dan Anak Ananda", 1.0
+"RS Umum Daerah Type D Pratama T. Cut Ali", "RS Pratama Raijua", 1.0
+"RS Umum Natama", "RS Islam Sitti Maryam", 1.0
+"RSAL dr SOEKANTYO JAHJA PUSPENERBAL", "RSUD Dua Pitue", 1.0
+"UPTD Rumah Sakit Pratama Nias", "RSAL dr SOEKANTYO JAHJA PUSPENERBAL", 1.0
+"UPTD Rumah Sakit Pratama Nias", "RSUD Dua Pitue", 1.0
+"RS Umum Sentra Medika", "RS Tk. II Dr. Soepraoen", 0.9933333333333333
+"RS Eka Hospital Depok", "Rumah Sakit Eka Hospital Cilegon", 0.989247311827957
+"RS Umum Pusat H. Adam Malik", "RS Umum Daerah Dr. Soetomo", 0.9806451612903225
+"RS Umum Pusat H. Adam Malik", "RS Umum Yarsi", 0.9746835443037974
+komunitas, jumlah, contoh
+160, 600, ["RS Umum Daerah Simeulue", "RS Umum Daerah Aceh Singkil", "RS Cahaya Sehat", "RS Umum Daerah H. Sahudin Kutacane", "RS Umum Pertamina Rantau"]
+246, 506, ["RS Umum Nurul Hasanah", "RS Ibu dan Anak Keluarga Desa", "RS Umum Montella", "RS Islam Ibnu Sina Sigli", "RS Umum PMI Cabang Aceh Utara"]
+863, 495, ["RS Umum Prima Inti Medika", "RS Umum Daerah Sultan Iskandar Muda Nagan Raya", "RS Tk. II Iskandar Muda Banda Aceh", "RS Umum Pertamedika Ummi Rosnati", "RS Umum Metro Medical Center"]
+2171, 433, ["Rumah Sakit Mulia Raya", "RS Umum Fandika", "RS Umum Ibnu Sina", "RS Umum Harapan Ibu", "RSU Telaga Bunda 2 Cot Gapu"]
+355, 365, ["RS Umum Citra Husada", "RS Umum Daerah Teungku Peukan", "RS Umum Daerah Dr. Zainoel Abidin", "RS Umum Daerah Meuraxa", "RS Umum Cempaka Lima"]
+215, 285, ["RS Umum Daerah Kota Subulussalam", "RS Umum Daerah Dr. H. Yulidin Away", "RS Umum Daerah Cut Nyak Dhien", "RSU PUTRI BIDADARI ACEH", "RUMAH SAKIT UMUM SWASTA CAHAYA HUSADA"]
+133, 272, ["RS Umum Daerah Datu Beru Takengon", "RS Gayo Medical Centre", "RS Umum Mufid", "RS Umum Daerah Dr. Fauziah Bireun", "RS Umum Daerah Muda Sedia Kabupaten Aceh Tamiang"]
+1467, 141, ["RS Umum Daerah Type D Pratama T. Cut Ali", "RS Hermina Aceh", "RS Umum Daerah dr. Muchtar Hasbi", "RS AL Sabang", "UPTD Rumah Sakit Pratama Nias"]
+1512, 57, ["RS Umum Mitra Medika Premiere", "RS Bhayangkara Tingkat II", "RS Pendidikan Prof. dr. Chairuddin Panusunan Lubis Universitas Sumatera Utara", "RS Khusus Bedah Setia Budi", "RS Tk. III 02.06.01 dr. Bratanata"]
+389, 44, ["RS Jiwa Aceh", "RS Jiwa Bina Karsa Tuntungan", "RS Umum Flora", "RS Jiwa Prof. Dr. Muhammad Ildrem", "RS Jiwa Bina Karsa Medan"]
+1059, 40, ["Rumah Sakit Khusus mata malahayati", "RS Khusus Mata Medan Baru Medical Centre", "RS Khusus Mata SMEC", "RS Khusus Mata Mencirim Tujuh-Tujuh", "RS Khusus Mata Provinsi Sumatera Utara"]
+2155, 38, ["RS Gigi Mulut Universitas Syiah Kuala", "RS Dhillon", "RS Khusus Gigi dan Mulut Univ. Sumatera Utara", "RS Gigi dan Mulut Prima", "RS Khusus Gigi dan Mulut Baiturrahmah"]
+505, 12, ["RS Jantung dan Pembuluh Darah Heartology", "RS Jantung Binawaluya", "RS Jantung dan Pembuluh Darah Harapan Kita", "RS Umum Annisa Queen", "RS Jantung dan Pembuluh Darah Paramarta"]
+provinsi, kota_kabupaten, layanan, penyedia_tercatat
+"ACEH", "ACEH BARAT", "Endokrinologi", 0
+"ACEH", "ACEH BESAR", "Endokrinologi", 0
+"ACEH", "ACEH JAYA", "Dermatologi / kulit dan kelamin", 0
+"ACEH", "ACEH JAYA", "Endokrinologi", 0
+"ACEH", "ACEH JAYA", "Gastroenterologi dan hepatologi", 0
+"ACEH", "ACEH SELATAN", "Gastroenterologi dan hepatologi", 0
+"ACEH", "ACEH SINGKIL", "Dermatologi / kulit dan kelamin", 0
+"ACEH", "ACEH SINGKIL", "Endokrinologi", 0
+"ACEH", "ACEH SINGKIL", "Gastroenterologi dan hepatologi", 0
+"ACEH", "ACEH TAMIANG", "Endokrinologi", 0
+"ACEH", "ACEH TAMIANG", "Gastroenterologi dan hepatologi", 0
+"ACEH", "ACEH TENGGARA", "Dermatologi / kulit dan kelamin", 0
+"ACEH", "ACEH TENGGARA", "Endokrinologi", 0
+"ACEH", "ACEH TENGGARA", "Gastroenterologi dan hepatologi", 0
+"ACEH", "ACEH TIMUR", "Endokrinologi", 0
+"ACEH", "ACEH TIMUR", "Gastroenterologi dan hepatologi", 0
+"ACEH", "ACEH UTARA", "Endokrinologi", 0
+"ACEH", "ACEH UTARA", "Gastroenterologi dan hepatologi", 0
+"ACEH", "BIREUEN", "Endokrinologi", 0
+"ACEH", "BIREUEN", "Gastroenterologi dan hepatologi", 0
+"ACEH", "GAYO LUES", "Gastroenterologi dan hepatologi", 0
+"ACEH", "KOTA LANGSA", "Endokrinologi", 0
+"ACEH", "KOTA SABANG", "Endokrinologi", 0
+"ACEH", "KOTA SABANG", "Gastroenterologi dan hepatologi", 0
+"ACEH", "KOTA SUBULUSSALAM", "Endokrinologi", 0
+"ACEH", "KOTA SUBULUSSALAM", "Gastroenterologi dan hepatologi", 0
+"ACEH", "NAGAN RAYA", "Dermatologi / kulit dan kelamin", 0
+"ACEH", "PIDIE", "Gastroenterologi dan hepatologi", 0
+"ACEH", "PIDIE JAYA", "Endokrinologi", 0
+"ACEH", "PIDIE JAYA", "Gastroenterologi dan hepatologi", 0
+"ACEH", "SIMEULUE", "Dermatologi / kulit dan kelamin", 0
+"ACEH", "SIMEULUE", "Endokrinologi", 0
+"ACEH", "SIMEULUE", "Gastroenterologi dan hepatologi", 0
+"BALI", "BULELENG", "Endokrinologi", 0
+"BALI", "BULELENG", "Gastroenterologi dan hepatologi", 0
+"BALI", "JEMBRANA", "Gastroenterologi dan hepatologi", 0
+"BALI", "KARANGASEM", "Endokrinologi", 0
+"BALI", "KARANGASEM", "Gastroenterologi dan hepatologi", 0
+"BALI", "TABANAN", "Endokrinologi", 0
+"BALI", "TABANAN", "Gastroenterologi dan hepatologi", 0
+"BANTEN", "LEBAK", "Gastroenterologi dan hepatologi", 0
+"BANTEN", "PANDEGLANG", "Endokrinologi", 0
+"BANTEN", "SERANG", "Endokrinologi", 0
+"BENGKULU", "BENGKULU SELATAN", "Dermatologi / kulit dan kelamin", 0
+"BENGKULU", "BENGKULU SELATAN", "Endokrinologi", 0
+"BENGKULU", "BENGKULU SELATAN", "Gastroenterologi dan hepatologi", 0
+"BENGKULU", "BENGKULU TENGAH", "Dermatologi / kulit dan kelamin", 0
+"BENGKULU", "BENGKULU TENGAH", "Endokrinologi", 0
+"BENGKULU", "BENGKULU TENGAH", "Gastroenterologi dan hepatologi", 0
+"BENGKULU", "BENGKULU UTARA", "Endokrinologi", 0
+"BENGKULU", "BENGKULU UTARA", "Gastroenterologi dan hepatologi", 0
+"BENGKULU", "KAUR", "Dermatologi / kulit dan kelamin", 0
+"BENGKULU", "KAUR", "Endokrinologi", 0
+"BENGKULU", "KAUR", "Gastroenterologi dan hepatologi", 0
+"BENGKULU", "KEPAHIANG", "Endokrinologi", 0
+"BENGKULU", "KEPAHIANG", "Gastroenterologi dan hepatologi", 0
+"BENGKULU", "KOTA BENGKULU", "Endokrinologi", 0
+"BENGKULU", "LEBONG", "Dermatologi / kulit dan kelamin", 0
+"BENGKULU", "LEBONG", "Endokrinologi", 0
+"BENGKULU", "LEBONG", "Gastroenterologi dan hepatologi", 0
+"BENGKULU", "MUKO MUKO", "Endokrinologi", 0
+"BENGKULU", "MUKO MUKO", "Gastroenterologi dan hepatologi", 0
+"BENGKULU", "REJANG LEBONG", "Gastroenterologi dan hepatologi", 0
+"BENGKULU", "SELUMA", "Dermatologi / kulit dan kelamin", 0
+"BENGKULU", "SELUMA", "Endokrinologi", 0
+"BENGKULU", "SELUMA", "Gastroenterologi dan hepatologi", 0
+"DKI JAKARTA", "KEPULAUAN SERIBU", "Dermatologi / kulit dan kelamin", 0
+"DKI JAKARTA", "KEPULAUAN SERIBU", "Endokrinologi", 0
+"DKI JAKARTA", "KEPULAUAN SERIBU", "Gastroenterologi dan hepatologi", 0
+"GORONTALO", "BOALEMO", "Endokrinologi", 0
+"GORONTALO", "BOALEMO", "Gastroenterologi dan hepatologi", 0
+"GORONTALO", "BONE BOLANGO", "Endokrinologi", 0
+"GORONTALO", "BONE BOLANGO", "Gastroenterologi dan hepatologi", 0
+"GORONTALO", "GORONTALO", "Gastroenterologi dan hepatologi", 0
+"GORONTALO", "GORONTALO UTARA", "Dermatologi / kulit dan kelamin", 0
+"GORONTALO", "GORONTALO UTARA", "Endokrinologi", 0
+"GORONTALO", "GORONTALO UTARA", "Gastroenterologi dan hepatologi", 0
+"GORONTALO", "KOTA GORONTALO", "Endokrinologi", 0
+"GORONTALO", "KOTA GORONTALO", "Gastroenterologi dan hepatologi", 0
+"GORONTALO", "POHUWATO", "Endokrinologi", 0
+"GORONTALO", "POHUWATO", "Gastroenterologi dan hepatologi", 0
+"JAMBI", "BATANG HARI", "Dermatologi / kulit dan kelamin", 0
+"JAMBI", "BATANG HARI", "Endokrinologi", 0
+"JAMBI", "BATANG HARI", "Gastroenterologi dan hepatologi", 0
+"JAMBI", "BUNGO", "Endokrinologi", 0
+"JAMBI", "BUNGO", "Gastroenterologi dan hepatologi", 0
+"JAMBI", "KERINCI", "Dermatologi / kulit dan kelamin", 0
+"JAMBI", "KERINCI", "Endokrinologi", 0
+"JAMBI", "KERINCI", "Gastroenterologi dan hepatologi", 0
+"JAMBI", "KOTA SUNGAI PENUH", "Dermatologi / kulit dan kelamin", 0
+"JAMBI", "KOTA SUNGAI PENUH", "Endokrinologi", 0
+"JAMBI", "KOTA SUNGAI PENUH", "Gastroenterologi dan hepatologi", 0
+"JAMBI", "MERANGIN", "Endokrinologi", 0
+"JAMBI", "MERANGIN", "Gastroenterologi dan hepatologi", 0
+"JAMBI", "MUARO JAMBI", "Dermatologi / kulit dan kelamin", 0
+"JAMBI", "SAROLANGUN", "Endokrinologi", 0
+"JAMBI", "SAROLANGUN", "Gastroenterologi dan hepatologi", 0
+"JAMBI", "TANJUNG JABUNG BARAT", "Endokrinologi", 0
+"JAMBI", "TANJUNG JABUNG BARAT", "Gastroenterologi dan hepatologi", 0
+"JAMBI", "TEBO", "Dermatologi / kulit dan kelamin", 0
+"JAMBI", "TEBO", "Endokrinologi", 0
+"JAMBI", "TEBO", "Gastroenterologi dan hepatologi", 0
+"JAWA BARAT", "BANDUNG BARAT", "Endokrinologi", 0
+"JAWA BARAT", "BANDUNG BARAT", "Gastroenterologi dan hepatologi", 0
+"JAWA BARAT", "CIAMIS", "Endokrinologi", 0
+"JAWA BARAT", "CIAMIS", "Gastroenterologi dan hepatologi", 0
+"JAWA BARAT", "CIANJUR", "Endokrinologi", 0
+"JAWA BARAT", "KOTA BANJAR", "Endokrinologi", 0
+"JAWA BARAT", "KOTA CIREBON", "Gastroenterologi dan hepatologi", 0
+"JAWA BARAT", "KOTA SUKABUMI", "Gastroenterologi dan hepatologi", 0
+"JAWA BARAT", "MAJALENGKA", "Endokrinologi", 0
+"JAWA BARAT", "MAJALENGKA", "Gastroenterologi dan hepatologi", 0
+"JAWA BARAT", "PANGANDARAN", "Endokrinologi", 0
+"JAWA BARAT", "PANGANDARAN", "Gastroenterologi dan hepatologi", 0
+"JAWA TENGAH", "CILACAP", "Gastroenterologi dan hepatologi", 0
+"JAWA TENGAH", "DEMAK", "Endokrinologi", 0
+"JAWA TENGAH", "DEMAK", "Gastroenterologi dan hepatologi", 0
+"JAWA TENGAH", "GROBOGAN", "Gastroenterologi dan hepatologi", 0
+"JAWA TENGAH", "JEPARA", "Endokrinologi", 0
+"JAWA TENGAH", "JEPARA", "Gastroenterologi dan hepatologi", 0
+"JAWA TENGAH", "KEBUMEN", "Gastroenterologi dan hepatologi", 0
+"JAWA TENGAH", "MAGELANG", "Endokrinologi", 0
+"JAWA TENGAH", "MAGELANG", "Gastroenterologi dan hepatologi", 0
+"JAWA TENGAH", "PATI", "Gastroenterologi dan hepatologi", 0
+"JAWA TENGAH", "SEMARANG", "Endokrinologi", 0
+"JAWA TENGAH", "SEMARANG", "Gastroenterologi dan hepatologi", 0
+"JAWA TENGAH", "TEGAL", "Endokrinologi", 0
+"JAWA TENGAH", "TEGAL", "Gastroenterologi dan hepatologi", 0
+"JAWA TENGAH", "TEMANGGUNG", "Gastroenterologi dan hepatologi", 0
+"JAWA TENGAH", "WONOSOBO", "Gastroenterologi dan hepatologi", 0
+"JAWA TIMUR", "BANGKALAN", "Endokrinologi", 0
+"JAWA TIMUR", "BANGKALAN", "Gastroenterologi dan hepatologi", 0
+"JAWA TIMUR", "BOJONEGORO", "Endokrinologi", 0
+"JAWA TIMUR", "KOTA BLITAR", "Gastroenterologi dan hepatologi", 0
+"JAWA TIMUR", "KOTA PASURUAN", "Endokrinologi", 0
+"JAWA TIMUR", "KOTA PASURUAN", "Gastroenterologi dan hepatologi", 0
+"JAWA TIMUR", "KOTA PROBOLINGGO", "Endokrinologi", 0
+"JAWA TIMUR", "MAGETAN", "Gastroenterologi dan hepatologi", 0
+"JAWA TIMUR", "NGAWI", "Endokrinologi", 0
+"JAWA TIMUR", "PAMEKASAN", "Endokrinologi", 0
+"JAWA TIMUR", "PAMEKASAN", "Gastroenterologi dan hepatologi", 0
+"JAWA TIMUR", "PROBOLINGGO", "Endokrinologi", 0
+"JAWA TIMUR", "SAMPANG", "Endokrinologi", 0
+"JAWA TIMUR", "SAMPANG", "Gastroenterologi dan hepatologi", 0
+"JAWA TIMUR", "SITUBONDO", "Endokrinologi", 0
+"JAWA TIMUR", "SITUBONDO", "Gastroenterologi dan hepatologi", 0
+"JAWA TIMUR", "TRENGGALEK", "Endokrinologi", 0
+"JAWA TIMUR", "TRENGGALEK", "Gastroenterologi dan hepatologi", 0
+"KALIMANTAN BARAT", "BENGKAYANG", "Dermatologi / kulit dan kelamin", 0
+"KALIMANTAN BARAT", "BENGKAYANG", "Endokrinologi", 0
+"KALIMANTAN BARAT", "BENGKAYANG", "Gastroenterologi dan hepatologi", 0
+"KALIMANTAN BARAT", "KAPUAS HULU", "Dermatologi / kulit dan kelamin", 0
+"KALIMANTAN BARAT", "KAPUAS HULU", "Endokrinologi", 0
+"KALIMANTAN BARAT", "KAPUAS HULU", "Gastroenterologi dan hepatologi", 0
+"KALIMANTAN BARAT", "KAYONG UTARA", "Dermatologi / kulit dan kelamin", 0
+"KALIMANTAN BARAT", "KAYONG UTARA", "Endokrinologi", 0
+"KALIMANTAN BARAT", "KAYONG UTARA", "Gastroenterologi dan hepatologi", 0
+"KALIMANTAN BARAT", "KETAPANG", "Endokrinologi", 0
+"KALIMANTAN BARAT", "KETAPANG", "Gastroenterologi dan hepatologi", 0
+"KALIMANTAN BARAT", "KOTA SINGKAWANG", "Endokrinologi", 0
+"KALIMANTAN BARAT", "KOTA SINGKAWANG", "Gastroenterologi dan hepatologi", 0
+"KALIMANTAN BARAT", "KUBU RAYA", "Endokrinologi", 0
+"KALIMANTAN BARAT", "KUBU RAYA", "Gastroenterologi dan hepatologi", 0
+"KALIMANTAN BARAT", "LANDAK", "Dermatologi / kulit dan kelamin", 0
+"KALIMANTAN BARAT", "LANDAK", "Endokrinologi", 0
+"KALIMANTAN BARAT", "LANDAK", "Gastroenterologi dan hepatologi", 0
+"KALIMANTAN BARAT", "MELAWI", "Dermatologi / kulit dan kelamin", 0
+"KALIMANTAN BARAT", "MELAWI", "Endokrinologi", 0
+"KALIMANTAN BARAT", "MELAWI", "Gastroenterologi dan hepatologi", 0
+"KALIMANTAN BARAT", "SAMBAS", "Endokrinologi", 0
+"KALIMANTAN BARAT", "SAMBAS", "Gastroenterologi dan hepatologi", 0
+"KALIMANTAN BARAT", "SANGGAU", "Dermatologi / kulit dan kelamin", 0
+"KALIMANTAN BARAT", "SANGGAU", "Endokrinologi", 0
+"KALIMANTAN BARAT", "SANGGAU", "Gastroenterologi dan hepatologi", 0
+"KALIMANTAN BARAT", "SEKADAU", "Dermatologi / kulit dan kelamin", 0
+"KALIMANTAN BARAT", "SEKADAU", "Endokrinologi", 0
+"KALIMANTAN BARAT", "SEKADAU", "Gastroenterologi dan hepatologi", 0
+"KALIMANTAN SELATAN", "BALANGAN", "Endokrinologi", 0
+"KALIMANTAN SELATAN", "BALANGAN", "Gastroenterologi dan hepatologi", 0
+"KALIMANTAN SELATAN", "BARITO KUALA", "Endokrinologi", 0
+"KALIMANTAN SELATAN", "BARITO KUALA", "Gastroenterologi dan hepatologi", 0
+"KALIMANTAN SELATAN", "HULU SUNGAI UTARA", "Endokrinologi", 0
+"KALIMANTAN SELATAN", "HULU SUNGAI UTARA", "Gastroenterologi dan hepatologi", 0
+"KALIMANTAN SELATAN", "KOTA BARU", "Dermatologi / kulit dan kelamin", 0
+"KALIMANTAN SELATAN", "KOTA BARU", "Endokrinologi", 0
+"KALIMANTAN SELATAN", "KOTA BARU", "Gastroenterologi dan hepatologi", 0
+"KALIMANTAN SELATAN", "TANAH BUMBU", "Endokrinologi", 0
+"KALIMANTAN SELATAN", "TANAH BUMBU", "Gastroenterologi dan hepatologi", 0
+"KALIMANTAN SELATAN", "TANAH LAUT", "Endokrinologi", 0
+"KALIMANTAN SELATAN", "TANAH LAUT", "Gastroenterologi dan hepatologi", 0
+"KALIMANTAN SELATAN", "TAPIN", "Endokrinologi", 0
+"KALIMANTAN SELATAN", "TAPIN", "Gastroenterologi dan hepatologi", 0
+"KALIMANTAN TENGAH", "BARITO SELATAN", "Endokrinologi", 0
+"KALIMANTAN TENGAH", "BARITO SELATAN", "Gastroenterologi dan hepatologi", 0
+"KALIMANTAN TENGAH", "BARITO TIMUR", "Dermatologi / kulit dan kelamin", 0
+"KALIMANTAN TENGAH", "BARITO TIMUR", "Endokrinologi", 0
+"KALIMANTAN TENGAH", "BARITO TIMUR", "Gastroenterologi dan hepatologi", 0
+"KALIMANTAN TENGAH", "BARITO UTARA", "Endokrinologi", 0
+"KALIMANTAN TENGAH", "BARITO UTARA", "Gastroenterologi dan hepatologi", 0
+"KALIMANTAN TENGAH", "GUNUNG MAS", "Dermatologi / kulit dan kelamin", 0
+"KALIMANTAN TENGAH", "GUNUNG MAS", "Endokrinologi", 0
+"KALIMANTAN TENGAH", "GUNUNG MAS", "Gastroenterologi dan hepatologi", 0
+"KALIMANTAN TENGAH", "KAPUAS", "Dermatologi / kulit dan kelamin", 0
+"KALIMANTAN TENGAH", "KAPUAS", "Endokrinologi", 0
+"KALIMANTAN TENGAH", "KAPUAS", "Gastroenterologi dan hepatologi", 0
+"KALIMANTAN TENGAH", "KATINGAN", "Dermatologi / kulit dan kelamin", 0
+"KALIMANTAN TENGAH", "KATINGAN", "Endokrinologi", 0
+"KALIMANTAN TENGAH", "KATINGAN", "Gastroenterologi dan hepatologi", 0
+"KALIMANTAN TENGAH", "LAMANDAU", "Dermatologi / kulit dan kelamin", 0
+"KALIMANTAN TENGAH", "LAMANDAU", "Endokrinologi", 0
+"KALIMANTAN TENGAH", "LAMANDAU", "Gastroenterologi dan hepatologi", 0
+"KALIMANTAN TENGAH", "MURUNG RAYA", "Dermatologi / kulit dan kelamin", 0
+"KALIMANTAN TENGAH", "MURUNG RAYA", "Endokrinologi", 0
+"KALIMANTAN TENGAH", "MURUNG RAYA", "Gastroenterologi dan hepatologi", 0
+"KALIMANTAN TENGAH", "PULANG PISAU", "Endokrinologi", 0
+"KALIMANTAN TENGAH", "PULANG PISAU", "Gastroenterologi dan hepatologi", 0
+"KALIMANTAN TENGAH", "SERUYAN", "Dermatologi / kulit dan kelamin", 0
+"KALIMANTAN TENGAH", "SERUYAN", "Endokrinologi", 0
+"KALIMANTAN TENGAH", "SERUYAN", "Gastroenterologi dan hepatologi", 0
+"KALIMANTAN TENGAH", "SUKAMARA", "Dermatologi / kulit dan kelamin", 0
+"KALIMANTAN TENGAH", "SUKAMARA", "Endokrinologi", 0
+"KALIMANTAN TENGAH", "SUKAMARA", "Gastroenterologi dan hepatologi", 0
+"KALIMANTAN TIMUR", "KUTAI BARAT", "Dermatologi / kulit dan kelamin", 0
+"KALIMANTAN TIMUR", "KUTAI BARAT", "Endokrinologi", 0
+"KALIMANTAN TIMUR", "KUTAI BARAT", "Gastroenterologi dan hepatologi", 0
+"KALIMANTAN TIMUR", "KUTAI KARTANEGARA", "Gastroenterologi dan hepatologi", 0
+"KALIMANTAN TIMUR", "KUTAI TIMUR", "Endokrinologi", 0
+"KALIMANTAN TIMUR", "KUTAI TIMUR", "Gastroenterologi dan hepatologi", 0
+"KALIMANTAN TIMUR", "MAHAKAM HULU", "Dermatologi / kulit dan kelamin", 0
+"KALIMANTAN TIMUR", "MAHAKAM HULU", "Endokrinologi", 0
+"KALIMANTAN TIMUR", "MAHAKAM HULU", "Gastroenterologi dan hepatologi", 0
+"KALIMANTAN TIMUR", "PASER", "Endokrinologi", 0
+"KALIMANTAN TIMUR", "PASER", "Gastroenterologi dan hepatologi", 0
+"KALIMANTAN TIMUR", "PENAJAM PASER UTARA", "Endokrinologi", 0
+"KALIMANTAN TIMUR", "PENAJAM PASER UTARA", "Gastroenterologi dan hepatologi", 0
+"KALIMANTAN UTARA", "BULUNGAN", "Endokrinologi", 0
+"KALIMANTAN UTARA", "BULUNGAN", "Gastroenterologi dan hepatologi", 0
+"KALIMANTAN UTARA", "KOTA TARAKAN", "Endokrinologi", 0
+"KALIMANTAN UTARA", "MALINAU", "Endokrinologi", 0
+"KALIMANTAN UTARA", "MALINAU", "Gastroenterologi dan hepatologi", 0
+"KALIMANTAN UTARA", "NUNUKAN", "Gastroenterologi dan hepatologi", 0
+"KALIMANTAN UTARA", "TANA TIDUNG", "Dermatologi / kulit dan kelamin", 0
+"KALIMANTAN UTARA", "TANA TIDUNG", "Endokrinologi", 0
+"KALIMANTAN UTARA", "TANA TIDUNG", "Gastroenterologi dan hepatologi", 0
+"KEPULAUAN BANGKA BELITUNG", "BANGKA", "Endokrinologi", 0
+"KEPULAUAN BANGKA BELITUNG", "BANGKA", "Gastroenterologi dan hepatologi", 0
+"KEPULAUAN BANGKA BELITUNG", "BANGKA BARAT", "Endokrinologi", 0
+"KEPULAUAN BANGKA BELITUNG", "BANGKA BARAT", "Gastroenterologi dan hepatologi", 0
+"KEPULAUAN BANGKA BELITUNG", "BANGKA SELATAN", "Endokrinologi", 0
+"KEPULAUAN BANGKA BELITUNG", "BANGKA SELATAN", "Gastroenterologi dan hepatologi", 0
+"KEPULAUAN BANGKA BELITUNG", "BANGKA TENGAH", "Endokrinologi", 0
+"KEPULAUAN BANGKA BELITUNG", "BELITUNG", "Dermatologi / kulit dan kelamin", 0
+"KEPULAUAN BANGKA BELITUNG", "BELITUNG", "Endokrinologi", 0
+"KEPULAUAN BANGKA BELITUNG", "BELITUNG", "Gastroenterologi dan hepatologi", 0
+"KEPULAUAN BANGKA BELITUNG", "BELITUNG TIMUR", "Dermatologi / kulit dan kelamin", 0
+"KEPULAUAN BANGKA BELITUNG", "BELITUNG TIMUR", "Endokrinologi", 0
+"KEPULAUAN BANGKA BELITUNG", "BELITUNG TIMUR", "Gastroenterologi dan hepatologi", 0
+"KEPULAUAN RIAU", "BINTAN", "Endokrinologi", 0
+"KEPULAUAN RIAU", "BINTAN", "Gastroenterologi dan hepatologi", 0
+"KEPULAUAN RIAU", "KARIMUN", "Endokrinologi", 0
+"KEPULAUAN RIAU", "KARIMUN", "Gastroenterologi dan hepatologi", 0
+"KEPULAUAN RIAU", "KEPULAUAN ANAMBAS", "Dermatologi / kulit dan kelamin", 0
+"KEPULAUAN RIAU", "KEPULAUAN ANAMBAS", "Endokrinologi", 0
+"KEPULAUAN RIAU", "KEPULAUAN ANAMBAS", "Gastroenterologi dan hepatologi", 0
+"KEPULAUAN RIAU", "KOTA TANJUNG PINANG", "Endokrinologi", 0
+"KEPULAUAN RIAU", "KOTA TANJUNG PINANG", "Gastroenterologi dan hepatologi", 0
+"KEPULAUAN RIAU", "LINGGA", "Dermatologi / kulit dan kelamin", 0
+"KEPULAUAN RIAU", "LINGGA", "Endokrinologi", 0
+"KEPULAUAN RIAU", "LINGGA", "Gastroenterologi dan hepatologi", 0
+"KEPULAUAN RIAU", "NATUNA", "Dermatologi / kulit dan kelamin", 0
+"KEPULAUAN RIAU", "NATUNA", "Endokrinologi", 0
+"KEPULAUAN RIAU", "NATUNA", "Gastroenterologi dan hepatologi", 0
+"LAMPUNG", "KOTA METRO", "Endokrinologi", 0
+"LAMPUNG", "KOTA METRO", "Gastroenterologi dan hepatologi", 0
+"LAMPUNG", "LAMPUNG BARAT", "Dermatologi / kulit dan kelamin", 0
+"LAMPUNG", "LAMPUNG BARAT", "Endokrinologi", 0
+"LAMPUNG", "LAMPUNG BARAT", "Gastroenterologi dan hepatologi", 0
+"LAMPUNG", "LAMPUNG SELATAN", "Endokrinologi", 0
+"LAMPUNG", "LAMPUNG SELATAN", "Gastroenterologi dan hepatologi", 0
+"LAMPUNG", "LAMPUNG TIMUR", "Dermatologi / kulit dan kelamin", 0
+"LAMPUNG", "LAMPUNG TIMUR", "Endokrinologi", 0
+"LAMPUNG", "LAMPUNG TIMUR", "Gastroenterologi dan hepatologi", 0
+"LAMPUNG", "MESUJI", "Dermatologi / kulit dan kelamin", 0
+"LAMPUNG", "MESUJI", "Endokrinologi", 0
+"LAMPUNG", "MESUJI", "Gastroenterologi dan hepatologi", 0
+"LAMPUNG", "PESAWARAN", "Gastroenterologi dan hepatologi", 0
+"LAMPUNG", "PESISIR BARAT", "Dermatologi / kulit dan kelamin", 0
+"LAMPUNG", "PESISIR BARAT", "Endokrinologi", 0
+"LAMPUNG", "PESISIR BARAT", "Gastroenterologi dan hepatologi", 0
+"LAMPUNG", "PRINGSEWU", "Gastroenterologi dan hepatologi", 0
+"LAMPUNG", "TANGGAMUS", "Dermatologi / kulit dan kelamin", 0
+"LAMPUNG", "TANGGAMUS", "Endokrinologi", 0
+"LAMPUNG", "TANGGAMUS", "Gastroenterologi dan hepatologi", 0
+"LAMPUNG", "TULANG BAWANG", "Endokrinologi", 0
+"LAMPUNG", "TULANG BAWANG", "Gastroenterologi dan hepatologi", 0
+"LAMPUNG", "TULANG BAWANG BARAT", "Dermatologi / kulit dan kelamin", 0
+"LAMPUNG", "TULANG BAWANG BARAT", "Gastroenterologi dan hepatologi", 0
+"LAMPUNG", "WAY KANAN", "Endokrinologi", 0
+"LAMPUNG", "WAY KANAN", "Gastroenterologi dan hepatologi", 0
+"MALUKU", "BURU", "Dermatologi / kulit dan kelamin", 0
+"MALUKU", "BURU", "Gastroenterologi dan hepatologi", 0
+"MALUKU", "BURU SELATAN", "Dermatologi / kulit dan kelamin", 0
+"MALUKU", "BURU SELATAN", "Endokrinologi", 0
+"MALUKU", "BURU SELATAN", "Gastroenterologi dan hepatologi", 0
+"MALUKU", "KEPULAUAN ARU", "Dermatologi / kulit dan kelamin", 0
+"MALUKU", "KEPULAUAN ARU", "Endokrinologi", 0
+"MALUKU", "KEPULAUAN ARU", "Gastroenterologi dan hepatologi", 0
+"MALUKU", "KEPULAUAN TANIMBAR", "Dermatologi / kulit dan kelamin", 0
+"MALUKU", "KEPULAUAN TANIMBAR", "Endokrinologi", 0
+"MALUKU", "KEPULAUAN TANIMBAR", "Gastroenterologi dan hepatologi", 0
+"MALUKU", "KOTA TUAL", "Dermatologi / kulit dan kelamin", 0
+"MALUKU", "KOTA TUAL", "Endokrinologi", 0
+"MALUKU", "KOTA TUAL", "Gastroenterologi dan hepatologi", 0
+"MALUKU", "MALUKU BARAT DAYA", "Dermatologi / kulit dan kelamin", 0
+"MALUKU", "MALUKU BARAT DAYA", "Endokrinologi", 0
+"MALUKU", "MALUKU BARAT DAYA", "Gastroenterologi dan hepatologi", 0
+"MALUKU", "MALUKU TENGGARA", "Endokrinologi", 0
+"MALUKU", "SERAM BAGIAN BARAT", "Dermatologi / kulit dan kelamin", 0
+"MALUKU", "SERAM BAGIAN BARAT", "Endokrinologi", 0
+"MALUKU", "SERAM BAGIAN BARAT", "Gastroenterologi dan hepatologi", 0
+"MALUKU", "SERAM BAGIAN TIMUR", "Endokrinologi", 0
+"MALUKU", "SERAM BAGIAN TIMUR", "Gastroenterologi dan hepatologi", 0
+"MALUKU UTARA", "HALMAHERA BARAT", "Dermatologi / kulit dan kelamin", 0
+"MALUKU UTARA", "HALMAHERA BARAT", "Endokrinologi", 0
+"MALUKU UTARA", "HALMAHERA BARAT", "Gastroenterologi dan hepatologi", 0
+"MALUKU UTARA", "HALMAHERA SELATAN", "Dermatologi / kulit dan kelamin", 0
+"MALUKU UTARA", "HALMAHERA SELATAN", "Endokrinologi", 0
+"MALUKU UTARA", "HALMAHERA SELATAN", "Gastroenterologi dan hepatologi", 0
+"MALUKU UTARA", "HALMAHERA TENGAH", "Dermatologi / kulit dan kelamin", 0
+"MALUKU UTARA", "HALMAHERA TENGAH", "Endokrinologi", 0
+"MALUKU UTARA", "HALMAHERA TENGAH", "Gastroenterologi dan hepatologi", 0
+"MALUKU UTARA", "HALMAHERA TIMUR", "Dermatologi / kulit dan kelamin", 0
+"MALUKU UTARA", "HALMAHERA TIMUR", "Gastroenterologi dan hepatologi", 0
+"MALUKU UTARA", "KEPULAUAN SULA", "Endokrinologi", 0
+"MALUKU UTARA", "KEPULAUAN SULA", "Gastroenterologi dan hepatologi", 0
+"MALUKU UTARA", "KOTA TERNATE", "Endokrinologi", 0
+"MALUKU UTARA", "KOTA TERNATE", "Gastroenterologi dan hepatologi", 0
+"MALUKU UTARA", "KOTA TIDORE KEPULAUAN", "Gastroenterologi dan hepatologi", 0
+"MALUKU UTARA", "PULAU MOROTAI", "Dermatologi / kulit dan kelamin", 0
+"MALUKU UTARA", "PULAU MOROTAI", "Endokrinologi", 0
+"MALUKU UTARA", "PULAU MOROTAI", "Gastroenterologi dan hepatologi", 0
+"MALUKU UTARA", "PULAU TALIABU", "Dermatologi / kulit dan kelamin", 0
+"MALUKU UTARA", "PULAU TALIABU", "Endokrinologi", 0
+"MALUKU UTARA", "PULAU TALIABU", "Gastroenterologi dan hepatologi", 0
+"NUSA TENGGARA BARAT", "BIMA", "Dermatologi / kulit dan kelamin", 0
+"NUSA TENGGARA BARAT", "BIMA", "Endokrinologi", 0
+"NUSA TENGGARA BARAT", "BIMA", "Gastroenterologi dan hepatologi", 0
+"NUSA TENGGARA BARAT", "DOMPU", "Dermatologi / kulit dan kelamin", 0
+"NUSA TENGGARA BARAT", "DOMPU", "Endokrinologi", 0
+"NUSA TENGGARA BARAT", "DOMPU", "Gastroenterologi dan hepatologi", 0
+"NUSA TENGGARA BARAT", "KOTA BIMA", "Dermatologi / kulit dan kelamin", 0
+"NUSA TENGGARA BARAT", "KOTA BIMA", "Endokrinologi", 0
+"NUSA TENGGARA BARAT", "KOTA BIMA", "Gastroenterologi dan hepatologi", 0
+"NUSA TENGGARA BARAT", "LOMBOK BARAT", "Endokrinologi", 0
+"NUSA TENGGARA BARAT", "LOMBOK BARAT", "Gastroenterologi dan hepatologi", 0
+"NUSA TENGGARA BARAT", "LOMBOK UTARA", "Dermatologi / kulit dan kelamin", 0
+"NUSA TENGGARA BARAT", "LOMBOK UTARA", "Endokrinologi", 0
+"NUSA TENGGARA BARAT", "LOMBOK UTARA", "Gastroenterologi dan hepatologi", 0
+"NUSA TENGGARA BARAT", "SUMBAWA BARAT", "Dermatologi / kulit dan kelamin", 0
+"NUSA TENGGARA BARAT", "SUMBAWA BARAT", "Gastroenterologi dan hepatologi", 0
+"NUSA TENGGARA TIMUR", "ALOR", "Dermatologi / kulit dan kelamin", 0
+"NUSA TENGGARA TIMUR", "ALOR", "Endokrinologi", 0
+"NUSA TENGGARA TIMUR", "ALOR", "Gastroenterologi dan hepatologi", 0
+"NUSA TENGGARA TIMUR", "BELU", "Dermatologi / kulit dan kelamin", 0
+"NUSA TENGGARA TIMUR", "BELU", "Endokrinologi", 0
+"NUSA TENGGARA TIMUR", "BELU", "Gastroenterologi dan hepatologi", 0
+"NUSA TENGGARA TIMUR", "ENDE", "Dermatologi / kulit dan kelamin", 0
+"NUSA TENGGARA TIMUR", "ENDE", "Endokrinologi", 0
+"NUSA TENGGARA TIMUR", "ENDE", "Gastroenterologi dan hepatologi", 0
+"NUSA TENGGARA TIMUR", "FLORES TIMUR", "Dermatologi / kulit dan kelamin", 0
+"NUSA TENGGARA TIMUR", "FLORES TIMUR", "Endokrinologi", 0
+"NUSA TENGGARA TIMUR", "FLORES TIMUR", "Gastroenterologi dan hepatologi", 0
+"NUSA TENGGARA TIMUR", "KUPANG", "Endokrinologi", 0
+"NUSA TENGGARA TIMUR", "KUPANG", "Gastroenterologi dan hepatologi", 0
+"NUSA TENGGARA TIMUR", "LEMBATA", "Dermatologi / kulit dan kelamin", 0
+"NUSA TENGGARA TIMUR", "LEMBATA", "Endokrinologi", 0
+"NUSA TENGGARA TIMUR", "LEMBATA", "Gastroenterologi dan hepatologi", 0
+"NUSA TENGGARA TIMUR", "MALAKA", "Dermatologi / kulit dan kelamin", 0
+"NUSA TENGGARA TIMUR", "MALAKA", "Endokrinologi", 0
+"NUSA TENGGARA TIMUR", "MALAKA", "Gastroenterologi dan hepatologi", 0
+"NUSA TENGGARA TIMUR", "MANGGARAI", "Endokrinologi", 0
+"NUSA TENGGARA TIMUR", "MANGGARAI", "Gastroenterologi dan hepatologi", 0
+"NUSA TENGGARA TIMUR", "MANGGARAI BARAT", "Endokrinologi", 0
+"NUSA TENGGARA TIMUR", "MANGGARAI BARAT", "Gastroenterologi dan hepatologi", 0
+"NUSA TENGGARA TIMUR", "MANGGARAI TIMUR", "Dermatologi / kulit dan kelamin", 0
+"NUSA TENGGARA TIMUR", "MANGGARAI TIMUR", "Endokrinologi", 0
+"NUSA TENGGARA TIMUR", "MANGGARAI TIMUR", "Gastroenterologi dan hepatologi", 0
+"NUSA TENGGARA TIMUR", "NAGEKEO", "Dermatologi / kulit dan kelamin", 0
+"NUSA TENGGARA TIMUR", "NAGEKEO", "Endokrinologi", 0
+"NUSA TENGGARA TIMUR", "NAGEKEO", "Gastroenterologi dan hepatologi", 0
+"NUSA TENGGARA TIMUR", "NGADA", "Endokrinologi", 0
+"NUSA TENGGARA TIMUR", "NGADA", "Gastroenterologi dan hepatologi", 0
+"NUSA TENGGARA TIMUR", "ROTE NDAO", "Dermatologi / kulit dan kelamin", 0
+"NUSA TENGGARA TIMUR", "ROTE NDAO", "Endokrinologi", 0
+"NUSA TENGGARA TIMUR", "ROTE NDAO", "Gastroenterologi dan hepatologi", 0
+"NUSA TENGGARA TIMUR", "SABU RAIJUA", "Dermatologi / kulit dan kelamin", 0
+"NUSA TENGGARA TIMUR", "SABU RAIJUA", "Endokrinologi", 0
+"NUSA TENGGARA TIMUR", "SABU RAIJUA", "Gastroenterologi dan hepatologi", 0
+"NUSA TENGGARA TIMUR", "SIKKA", "Dermatologi / kulit dan kelamin", 0
+"NUSA TENGGARA TIMUR", "SIKKA", "Gastroenterologi dan hepatologi", 0
+"NUSA TENGGARA TIMUR", "SUMBA BARAT", "Endokrinologi", 0
+"NUSA TENGGARA TIMUR", "SUMBA BARAT", "Gastroenterologi dan hepatologi", 0
+"NUSA TENGGARA TIMUR", "SUMBA BARAT DAYA", "Endokrinologi", 0
+"NUSA TENGGARA TIMUR", "SUMBA BARAT DAYA", "Gastroenterologi dan hepatologi", 0
+"NUSA TENGGARA TIMUR", "SUMBA TENGAH", "Dermatologi / kulit dan kelamin", 0
+"NUSA TENGGARA TIMUR", "SUMBA TENGAH", "Endokrinologi", 0
+"NUSA TENGGARA TIMUR", "SUMBA TENGAH", "Gastroenterologi dan hepatologi", 0
+"NUSA TENGGARA TIMUR", "SUMBA TIMUR", "Dermatologi / kulit dan kelamin", 0
+"NUSA TENGGARA TIMUR", "SUMBA TIMUR", "Endokrinologi", 0
+"NUSA TENGGARA TIMUR", "SUMBA TIMUR", "Gastroenterologi dan hepatologi", 0
+"NUSA TENGGARA TIMUR", "TIMOR TENGAH SELATAN", "Dermatologi / kulit dan kelamin", 0
+"NUSA TENGGARA TIMUR", "TIMOR TENGAH SELATAN", "Endokrinologi", 0
+"NUSA TENGGARA TIMUR", "TIMOR TENGAH SELATAN", "Gastroenterologi dan hepatologi", 0
+"NUSA TENGGARA TIMUR", "TIMOR TENGAH UTARA", "Dermatologi / kulit dan kelamin", 0
+"NUSA TENGGARA TIMUR", "TIMOR TENGAH UTARA", "Endokrinologi", 0
+"NUSA TENGGARA TIMUR", "TIMOR TENGAH UTARA", "Gastroenterologi dan hepatologi", 0
+"PAPUA", "BIAK NUMFOR", "Endokrinologi", 0
+"PAPUA", "BIAK NUMFOR", "Gastroenterologi dan hepatologi", 0
+"PAPUA", "JAYAPURA", "Dermatologi / kulit dan kelamin", 0
+"PAPUA", "JAYAPURA", "Endokrinologi", 0
+"PAPUA", "KEEROM", "Dermatologi / kulit dan kelamin", 0
+"PAPUA", "KEEROM", "Endokrinologi", 0
+"PAPUA", "KEEROM", "Gastroenterologi dan hepatologi", 0
+"PAPUA", "KEPULAUAN YAPEN", "Endokrinologi", 0
+"PAPUA", "KEPULAUAN YAPEN", "Gastroenterologi dan hepatologi", 0
+"PAPUA", "MAMBERAMO RAYA", "Dermatologi / kulit dan kelamin", 0
+"PAPUA", "MAMBERAMO RAYA", "Endokrinologi", 0
+"PAPUA", "MAMBERAMO RAYA", "Gastroenterologi dan hepatologi", 0
+"PAPUA", "SARMI", "Dermatologi / kulit dan kelamin", 0
+"PAPUA", "SARMI", "Endokrinologi", 0
+"PAPUA", "SARMI", "Gastroenterologi dan hepatologi", 0
+"PAPUA", "SUPIORI", "Endokrinologi", 0
+"PAPUA", "SUPIORI", "Gastroenterologi dan hepatologi", 0
+"PAPUA BARAT", "FAKFAK", "Dermatologi / kulit dan kelamin", 0
+"PAPUA BARAT", "FAKFAK", "Gastroenterologi dan hepatologi", 0
+"PAPUA BARAT", "KAIMANA", "Dermatologi / kulit dan kelamin", 0
+"PAPUA BARAT", "KAIMANA", "Endokrinologi", 0
+"PAPUA BARAT", "KAIMANA", "Gastroenterologi dan hepatologi", 0
+"PAPUA BARAT", "MANOKWARI", "Dermatologi / kulit dan kelamin", 0
+"PAPUA BARAT", "MANOKWARI", "Endokrinologi", 0
+"PAPUA BARAT", "MANOKWARI", "Gastroenterologi dan hepatologi", 0
+"PAPUA BARAT", "MANOKWARI SELATAN", "Dermatologi / kulit dan kelamin", 0
+"PAPUA BARAT", "MANOKWARI SELATAN", "Endokrinologi", 0
+"PAPUA BARAT", "MANOKWARI SELATAN", "Gastroenterologi dan hepatologi", 0
+"PAPUA BARAT", "PEGUNUNGAN ARFAK", "Dermatologi / kulit dan kelamin", 0
+"PAPUA BARAT", "PEGUNUNGAN ARFAK", "Endokrinologi", 0
+"PAPUA BARAT", "PEGUNUNGAN ARFAK", "Gastroenterologi dan hepatologi", 0
+"PAPUA BARAT", "TELUK BINTUNI", "Endokrinologi", 0
+"PAPUA BARAT", "TELUK BINTUNI", "Gastroenterologi dan hepatologi", 0
+"PAPUA BARAT", "TELUK WONDAMA", "Dermatologi / kulit dan kelamin", 0
+"PAPUA BARAT", "TELUK WONDAMA", "Endokrinologi", 0
+"PAPUA BARAT", "TELUK WONDAMA", "Gastroenterologi dan hepatologi", 0
+"PAPUA BARAT DAYA", "KOTA SORONG", "Endokrinologi", 0
+"PAPUA BARAT DAYA", "KOTA SORONG", "Gastroenterologi dan hepatologi", 0
+"PAPUA BARAT DAYA", "MAYBRAT", "Dermatologi / kulit dan kelamin", 0
+"PAPUA BARAT DAYA", "MAYBRAT", "Endokrinologi", 0
+"PAPUA BARAT DAYA", "MAYBRAT", "Gastroenterologi dan hepatologi", 0
+"PAPUA BARAT DAYA", "RAJA AMPAT", "Dermatologi / kulit dan kelamin", 0
+"PAPUA BARAT DAYA", "RAJA AMPAT", "Endokrinologi", 0
+"PAPUA BARAT DAYA", "RAJA AMPAT", "Gastroenterologi dan hepatologi", 0
+"PAPUA BARAT DAYA", "SORONG", "Endokrinologi", 0
+"PAPUA BARAT DAYA", "SORONG", "Gastroenterologi dan hepatologi", 0
+"PAPUA BARAT DAYA", "TAMBRAUW", "Dermatologi / kulit dan kelamin", 0
+"PAPUA BARAT DAYA", "TAMBRAUW", "Endokrinologi", 0
+"PAPUA BARAT DAYA", "TAMBRAUW", "Gastroenterologi dan hepatologi", 0
+"PAPUA PEGUNUNGAN", "JAYAWIJAYA", "Endokrinologi", 0
+"PAPUA PEGUNUNGAN", "JAYAWIJAYA", "Gastroenterologi dan hepatologi", 0
+"PAPUA PEGUNUNGAN", "LANNY JAYA", "Dermatologi / kulit dan kelamin", 0
+"PAPUA PEGUNUNGAN", "LANNY JAYA", "Endokrinologi", 0
+"PAPUA PEGUNUNGAN", "LANNY JAYA", "Gastroenterologi dan hepatologi", 0
+"PAPUA PEGUNUNGAN", "MAMBERAMO TENGAH", "Dermatologi / kulit dan kelamin", 0
+"PAPUA PEGUNUNGAN", "MAMBERAMO TENGAH", "Endokrinologi", 0
+"PAPUA PEGUNUNGAN", "MAMBERAMO TENGAH", "Gastroenterologi dan hepatologi", 0
+"PAPUA PEGUNUNGAN", "NDUGA", "Endokrinologi", 0
+"PAPUA PEGUNUNGAN", "NDUGA", "Gastroenterologi dan hepatologi", 0
+"PAPUA PEGUNUNGAN", "PEGUNUNGAN BINTANG", "Dermatologi / kulit dan kelamin", 0
+"PAPUA PEGUNUNGAN", "PEGUNUNGAN BINTANG", "Endokrinologi", 0
+"PAPUA PEGUNUNGAN", "PEGUNUNGAN BINTANG", "Gastroenterologi dan hepatologi", 0
+"PAPUA PEGUNUNGAN", "TOLIKARA", "Dermatologi / kulit dan kelamin", 0
+"PAPUA PEGUNUNGAN", "TOLIKARA", "Endokrinologi", 0
+"PAPUA PEGUNUNGAN", "TOLIKARA", "Gastroenterologi dan hepatologi", 0
+"PAPUA PEGUNUNGAN", "YAHUKIMO", "Dermatologi / kulit dan kelamin", 0
+"PAPUA PEGUNUNGAN", "YAHUKIMO", "Endokrinologi", 0
+"PAPUA PEGUNUNGAN", "YAHUKIMO", "Gastroenterologi dan hepatologi", 0
+"PAPUA PEGUNUNGAN", "YALIMO", "Dermatologi / kulit dan kelamin", 0
+"PAPUA PEGUNUNGAN", "YALIMO", "Endokrinologi", 0
+"PAPUA PEGUNUNGAN", "YALIMO", "Gastroenterologi dan hepatologi", 0
+"PAPUA SELATAN", "ASMAT", "Dermatologi / kulit dan kelamin", 0
+"PAPUA SELATAN", "ASMAT", "Endokrinologi", 0
+"PAPUA SELATAN", "ASMAT", "Gastroenterologi dan hepatologi", 0
+"PAPUA SELATAN", "BOVEN DIGOEL", "Dermatologi / kulit dan kelamin", 0
+"PAPUA SELATAN", "BOVEN DIGOEL", "Endokrinologi", 0
+"PAPUA SELATAN", "BOVEN DIGOEL", "Gastroenterologi dan hepatologi", 0
+"PAPUA SELATAN", "MAPPI", "Dermatologi / kulit dan kelamin", 0
+"PAPUA SELATAN", "MAPPI", "Endokrinologi", 0
+"PAPUA SELATAN", "MAPPI", "Gastroenterologi dan hepatologi", 0
+"PAPUA TENGAH", "DEIYAI", "Dermatologi / kulit dan kelamin", 0
+"PAPUA TENGAH", "DEIYAI", "Endokrinologi", 0
+"PAPUA TENGAH", "DEIYAI", "Gastroenterologi dan hepatologi", 0
+"PAPUA TENGAH", "DOGIYAI", "Dermatologi / kulit dan kelamin", 0
+"PAPUA TENGAH", "DOGIYAI", "Endokrinologi", 0
+"PAPUA TENGAH", "DOGIYAI", "Gastroenterologi dan hepatologi", 0
+"PAPUA TENGAH", "INTAN JAYA", "Dermatologi / kulit dan kelamin", 0
+"PAPUA TENGAH", "INTAN JAYA", "Endokrinologi", 0
+"PAPUA TENGAH", "INTAN JAYA", "Gastroenterologi dan hepatologi", 0
+"PAPUA TENGAH", "NABIRE", "Gastroenterologi dan hepatologi", 0
+"PAPUA TENGAH", "PANIAI", "Dermatologi / kulit dan kelamin", 0
+"PAPUA TENGAH", "PANIAI", "Endokrinologi", 0
+"PAPUA TENGAH", "PANIAI", "Gastroenterologi dan hepatologi", 0
+"PAPUA TENGAH", "PUNCAK", "Dermatologi / kulit dan kelamin", 0
+"PAPUA TENGAH", "PUNCAK", "Endokrinologi", 0
+"PAPUA TENGAH", "PUNCAK", "Gastroenterologi dan hepatologi", 0
+"PAPUA TENGAH", "PUNCAK JAYA", "Endokrinologi", 0
+"PAPUA TENGAH", "PUNCAK JAYA", "Gastroenterologi dan hepatologi", 0
+"RIAU", "BENGKALIS", "Gastroenterologi dan hepatologi", 0
+"RIAU", "INDRAGIRI HILIR", "Endokrinologi", 0
+"RIAU", "INDRAGIRI HILIR", "Gastroenterologi dan hepatologi", 0
+"RIAU", "INDRAGIRI HULU", "Endokrinologi", 0
+"RIAU", "INDRAGIRI HULU", "Gastroenterologi dan hepatologi", 0
+"RIAU", "KAMPAR", "Endokrinologi", 0
+"RIAU", "KAMPAR", "Gastroenterologi dan hepatologi", 0
+"RIAU", "KEPULAUAN MERANTI", "Dermatologi / kulit dan kelamin", 0
+"RIAU", "KEPULAUAN MERANTI", "Endokrinologi", 0
+"RIAU", "KEPULAUAN MERANTI", "Gastroenterologi dan hepatologi", 0
+"RIAU", "KOTA DUMAI", "Gastroenterologi dan hepatologi", 0
+"RIAU", "KUANTAN SINGINGI", "Endokrinologi", 0
+"RIAU", "KUANTAN SINGINGI", "Gastroenterologi dan hepatologi", 0
+"RIAU", "PELALAWAN", "Endokrinologi", 0
+"RIAU", "PELALAWAN", "Gastroenterologi dan hepatologi", 0
+"RIAU", "ROKAN HILIR", "Endokrinologi", 0
+"RIAU", "ROKAN HILIR", "Gastroenterologi dan hepatologi", 0
+"RIAU", "ROKAN HULU", "Gastroenterologi dan hepatologi", 0
+"RIAU", "SIAK", "Endokrinologi", 0
+"RIAU", "SIAK", "Gastroenterologi dan hepatologi", 0
+"SULAWESI BARAT", "MAJENE", "Endokrinologi", 0
+"SULAWESI BARAT", "MAJENE", "Gastroenterologi dan hepatologi", 0
+"SULAWESI BARAT", "MAMASA", "Dermatologi / kulit dan kelamin", 0
+"SULAWESI BARAT", "MAMASA", "Endokrinologi", 0
+"SULAWESI BARAT", "MAMASA", "Gastroenterologi dan hepatologi", 0
+"SULAWESI BARAT", "MAMUJU", "Gastroenterologi dan hepatologi", 0
+"SULAWESI BARAT", "MAMUJU TENGAH", "Dermatologi / kulit dan kelamin", 0
+"SULAWESI BARAT", "MAMUJU TENGAH", "Endokrinologi", 0
+"SULAWESI BARAT", "MAMUJU TENGAH", "Gastroenterologi dan hepatologi", 0
+"SULAWESI BARAT", "PASANGKAYU", "Dermatologi / kulit dan kelamin", 0
+"SULAWESI BARAT", "PASANGKAYU", "Endokrinologi", 0
+"SULAWESI BARAT", "PASANGKAYU", "Gastroenterologi dan hepatologi", 0
+"SULAWESI BARAT", "POLEWALI MANDAR", "Endokrinologi", 0
+"SULAWESI BARAT", "POLEWALI MANDAR", "Gastroenterologi dan hepatologi", 0
+"SULAWESI SELATAN", "BANTAENG", "Endokrinologi", 0
+"SULAWESI SELATAN", "BANTAENG", "Gastroenterologi dan hepatologi", 0
+"SULAWESI SELATAN", "BARRU", "Endokrinologi", 0
+"SULAWESI SELATAN", "ENREKANG", "Dermatologi / kulit dan kelamin", 0
+"SULAWESI SELATAN", "ENREKANG", "Endokrinologi", 0
+"SULAWESI SELATAN", "ENREKANG", "Gastroenterologi dan hepatologi", 0
+"SULAWESI SELATAN", "KEPULAUAN SELAYAR", "Dermatologi / kulit dan kelamin", 0
+"SULAWESI SELATAN", "KEPULAUAN SELAYAR", "Endokrinologi", 0
+"SULAWESI SELATAN", "KEPULAUAN SELAYAR", "Gastroenterologi dan hepatologi", 0
+"SULAWESI SELATAN", "KOTA PALOPO", "Endokrinologi", 0
+"SULAWESI SELATAN", "KOTA PALOPO", "Gastroenterologi dan hepatologi", 0
+"SULAWESI SELATAN", "LUWU", "Endokrinologi", 0
+"SULAWESI SELATAN", "LUWU", "Gastroenterologi dan hepatologi", 0
+"SULAWESI SELATAN", "LUWU UTARA", "Endokrinologi", 0
+"SULAWESI SELATAN", "LUWU UTARA", "Gastroenterologi dan hepatologi", 0
+"SULAWESI SELATAN", "MAROS", "Endokrinologi", 0
+"SULAWESI SELATAN", "MAROS", "Gastroenterologi dan hepatologi", 0
+"SULAWESI SELATAN", "PANGKAJENE KEPULAUAN", "Endokrinologi", 0
+"SULAWESI SELATAN", "PANGKAJENE KEPULAUAN", "Gastroenterologi dan hepatologi", 0
+"SULAWESI SELATAN", "PINRANG", "Endokrinologi", 0
+"SULAWESI SELATAN", "PINRANG", "Gastroenterologi dan hepatologi", 0
+"SULAWESI SELATAN", "SIDENRENG RAPPANG", "Endokrinologi", 0
+"SULAWESI SELATAN", "SIDENRENG RAPPANG", "Gastroenterologi dan hepatologi", 0
+"SULAWESI SELATAN", "SINJAI", "Endokrinologi", 0
+"SULAWESI SELATAN", "SINJAI", "Gastroenterologi dan hepatologi", 0
+"SULAWESI SELATAN", "SOPPENG", "Gastroenterologi dan hepatologi", 0
+"SULAWESI SELATAN", "TAKALAR", "Endokrinologi", 0
+"SULAWESI SELATAN", "TAKALAR", "Gastroenterologi dan hepatologi", 0
+"SULAWESI SELATAN", "TORAJA UTARA", "Endokrinologi", 0
+"SULAWESI SELATAN", "TORAJA UTARA", "Gastroenterologi dan hepatologi", 0
+"SULAWESI SELATAN", "WAJO", "Endokrinologi", 0
+"SULAWESI SELATAN", "WAJO", "Gastroenterologi dan hepatologi", 0
+"SULAWESI TENGAH", "BANGGAI", "Endokrinologi", 0
+"SULAWESI TENGAH", "BANGGAI", "Gastroenterologi dan hepatologi", 0
+"SULAWESI TENGAH", "BANGGAI KEPULAUAN", "Dermatologi / kulit dan kelamin", 0
+"SULAWESI TENGAH", "BANGGAI KEPULAUAN", "Endokrinologi", 0
+"SULAWESI TENGAH", "BANGGAI KEPULAUAN", "Gastroenterologi dan hepatologi", 0
+"SULAWESI TENGAH", "BANGGAI LAUT", "Dermatologi / kulit dan kelamin", 0
+"SULAWESI TENGAH", "BANGGAI LAUT", "Endokrinologi", 0
+"SULAWESI TENGAH", "BANGGAI LAUT", "Gastroenterologi dan hepatologi", 0
+"SULAWESI TENGAH", "BUOL", "Dermatologi / kulit dan kelamin", 0
+"SULAWESI TENGAH", "BUOL", "Endokrinologi", 0
+"SULAWESI TENGAH", "BUOL", "Gastroenterologi dan hepatologi", 0
+"SULAWESI TENGAH", "DONGGALA", "Endokrinologi", 0
+"SULAWESI TENGAH", "DONGGALA", "Gastroenterologi dan hepatologi", 0
+"SULAWESI TENGAH", "MOROWALI", "Endokrinologi", 0
+"SULAWESI TENGAH", "MOROWALI", "Gastroenterologi dan hepatologi", 0
+"SULAWESI TENGAH", "MOROWALI UTARA", "Gastroenterologi dan hepatologi", 0
+"SULAWESI TENGAH", "PARIGI MOUTONG", "Endokrinologi", 0
+"SULAWESI TENGAH", "PARIGI MOUTONG", "Gastroenterologi dan hepatologi", 0
+"SULAWESI TENGAH", "POSO", "Dermatologi / kulit dan kelamin", 0
+"SULAWESI TENGAH", "POSO", "Endokrinologi", 0
+"SULAWESI TENGAH", "POSO", "Gastroenterologi dan hepatologi", 0
+"SULAWESI TENGAH", "SIGI", "Endokrinologi", 0
+"SULAWESI TENGAH", "SIGI", "Gastroenterologi dan hepatologi", 0
+"SULAWESI TENGAH", "TOJO UNA-UNA", "Endokrinologi", 0
+"SULAWESI TENGAH", "TOJO UNA-UNA", "Gastroenterologi dan hepatologi", 0
+"SULAWESI TENGAH", "TOLI-TOLI", "Endokrinologi", 0
+"SULAWESI TENGAH", "TOLI-TOLI", "Gastroenterologi dan hepatologi", 0
+"SULAWESI TENGGARA", "BOMBANA", "Dermatologi / kulit dan kelamin", 0
+"SULAWESI TENGGARA", "BUTON", "Dermatologi / kulit dan kelamin", 0
+"SULAWESI TENGGARA", "BUTON", "Endokrinologi", 0
+"SULAWESI TENGGARA", "BUTON", "Gastroenterologi dan hepatologi", 0
+"SULAWESI TENGGARA", "BUTON SELATAN", "Dermatologi / kulit dan kelamin", 0
+"SULAWESI TENGGARA", "BUTON SELATAN", "Endokrinologi", 0
+"SULAWESI TENGGARA", "BUTON SELATAN", "Gastroenterologi dan hepatologi", 0
+"SULAWESI TENGGARA", "BUTON TENGAH", "Dermatologi / kulit dan kelamin", 0
+"SULAWESI TENGGARA", "BUTON TENGAH", "Endokrinologi", 0
+"SULAWESI TENGGARA", "BUTON TENGAH", "Gastroenterologi dan hepatologi", 0
+"SULAWESI TENGGARA", "BUTON UTARA", "Endokrinologi", 0
+"SULAWESI TENGGARA", "BUTON UTARA", "Gastroenterologi dan hepatologi", 0
+"SULAWESI TENGGARA", "KOLAKA TIMUR", "Dermatologi / kulit dan kelamin", 0
+"SULAWESI TENGGARA", "KOLAKA TIMUR", "Endokrinologi", 0
+"SULAWESI TENGGARA", "KOLAKA TIMUR", "Gastroenterologi dan hepatologi", 0
+"SULAWESI TENGGARA", "KOLAKA UTARA", "Endokrinologi", 0
+"SULAWESI TENGGARA", "KOLAKA UTARA", "Gastroenterologi dan hepatologi", 0
+"SULAWESI TENGGARA", "KONAWE", "Endokrinologi", 0
+"SULAWESI TENGGARA", "KONAWE", "Gastroenterologi dan hepatologi", 0
+"SULAWESI TENGGARA", "KONAWE KEPULAUAN", "Dermatologi / kulit dan kelamin", 0
+"SULAWESI TENGGARA", "KONAWE KEPULAUAN", "Endokrinologi", 0
+"SULAWESI TENGGARA", "KONAWE KEPULAUAN", "Gastroenterologi dan hepatologi", 0
+"SULAWESI TENGGARA", "KONAWE SELATAN", "Dermatologi / kulit dan kelamin", 0
+"SULAWESI TENGGARA", "KONAWE SELATAN", "Endokrinologi", 0
+"SULAWESI TENGGARA", "KONAWE SELATAN", "Gastroenterologi dan hepatologi", 0
+"SULAWESI TENGGARA", "KONAWE UTARA", "Dermatologi / kulit dan kelamin", 0
+"SULAWESI TENGGARA", "KONAWE UTARA", "Endokrinologi", 0
+"SULAWESI TENGGARA", "KONAWE UTARA", "Gastroenterologi dan hepatologi", 0
+"SULAWESI TENGGARA", "KOTA BAU-BAU", "Endokrinologi", 0
+"SULAWESI TENGGARA", "KOTA BAU-BAU", "Gastroenterologi dan hepatologi", 0
+"SULAWESI TENGGARA", "KOTA KENDARI", "Endokrinologi", 0
+"SULAWESI TENGGARA", "MUNA", "Dermatologi / kulit dan kelamin", 0
+"SULAWESI TENGGARA", "MUNA", "Endokrinologi", 0
+"SULAWESI TENGGARA", "MUNA", "Gastroenterologi dan hepatologi", 0
+"SULAWESI TENGGARA", "MUNA BARAT", "Dermatologi / kulit dan kelamin", 0
+"SULAWESI TENGGARA", "MUNA BARAT", "Endokrinologi", 0
+"SULAWESI TENGGARA", "MUNA BARAT", "Gastroenterologi dan hepatologi", 0
+"SULAWESI TENGGARA", "WAKATOBI", "Dermatologi / kulit dan kelamin", 0
+"SULAWESI TENGGARA", "WAKATOBI", "Endokrinologi", 0
+"SULAWESI TENGGARA", "WAKATOBI", "Gastroenterologi dan hepatologi", 0
+"SULAWESI UTARA", "BOLAANG MONGONDOW", "Endokrinologi", 0
+"SULAWESI UTARA", "BOLAANG MONGONDOW", "Gastroenterologi dan hepatologi", 0
+"SULAWESI UTARA", "BOLAANG MONGONDOW SELATAN", "Dermatologi / kulit dan kelamin", 0
+"SULAWESI UTARA", "BOLAANG MONGONDOW SELATAN", "Endokrinologi", 0
+"SULAWESI UTARA", "BOLAANG MONGONDOW SELATAN", "Gastroenterologi dan hepatologi", 0
+"SULAWESI UTARA", "BOLAANG MONGONDOW TIMUR", "Dermatologi / kulit dan kelamin", 0
+"SULAWESI UTARA", "BOLAANG MONGONDOW TIMUR", "Endokrinologi", 0
+"SULAWESI UTARA", "BOLAANG MONGONDOW TIMUR", "Gastroenterologi dan hepatologi", 0
+"SULAWESI UTARA", "BOLAANG MONGONDOW UTARA", "Dermatologi / kulit dan kelamin", 0
+"SULAWESI UTARA", "BOLAANG MONGONDOW UTARA", "Endokrinologi", 0
+"SULAWESI UTARA", "BOLAANG MONGONDOW UTARA", "Gastroenterologi dan hepatologi", 0
+"SULAWESI UTARA", "KEPULAUAN SANGIHE", "Endokrinologi", 0
+"SULAWESI UTARA", "KEPULAUAN SIAU TAGULANDANG BIARO", "Endokrinologi", 0
+"SULAWESI UTARA", "KEPULAUAN SIAU TAGULANDANG BIARO", "Gastroenterologi dan hepatologi", 0
+"SULAWESI UTARA", "KEPULAUAN TALAUD", "Dermatologi / kulit dan kelamin", 0
+"SULAWESI UTARA", "KEPULAUAN TALAUD", "Endokrinologi", 0
+"SULAWESI UTARA", "KEPULAUAN TALAUD", "Gastroenterologi dan hepatologi", 0
+"SULAWESI UTARA", "KOTA BITUNG", "Gastroenterologi dan hepatologi", 0
+"SULAWESI UTARA", "KOTA KOTAMOBAGU", "Endokrinologi", 0
+"SULAWESI UTARA", "KOTA KOTAMOBAGU", "Gastroenterologi dan hepatologi", 0
+"SULAWESI UTARA", "KOTA TOMOHON", "Endokrinologi", 0
+"SULAWESI UTARA", "MINAHASA SELATAN", "Endokrinologi", 0
+"SULAWESI UTARA", "MINAHASA SELATAN", "Gastroenterologi dan hepatologi", 0
+"SULAWESI UTARA", "MINAHASA TENGGARA", "Dermatologi / kulit dan kelamin", 0
+"SULAWESI UTARA", "MINAHASA TENGGARA", "Endokrinologi", 0
+"SULAWESI UTARA", "MINAHASA TENGGARA", "Gastroenterologi dan hepatologi", 0
+"SUMATERA BARAT", "DHARMASRAYA", "Endokrinologi", 0
+"SUMATERA BARAT", "DHARMASRAYA", "Gastroenterologi dan hepatologi", 0
+"SUMATERA BARAT", "KEPULAUAN MENTAWAI", "Dermatologi / kulit dan kelamin", 0
+"SUMATERA BARAT", "KEPULAUAN MENTAWAI", "Endokrinologi", 0
+"SUMATERA BARAT", "KEPULAUAN MENTAWAI", "Gastroenterologi dan hepatologi", 0
+"SUMATERA BARAT", "KOTA PADANG PANJANG", "Endokrinologi", 0
+"SUMATERA BARAT", "KOTA PADANG PANJANG", "Gastroenterologi dan hepatologi", 0
+"SUMATERA BARAT", "KOTA PARIAMAN", "Gastroenterologi dan hepatologi", 0
+"SUMATERA BARAT", "KOTA PAYAKUMBUH", "Endokrinologi", 0
+"SUMATERA BARAT", "KOTA PAYAKUMBUH", "Gastroenterologi dan hepatologi", 0
+"SUMATERA BARAT", "KOTA SAWAH LUNTO", "Endokrinologi", 0
+"SUMATERA BARAT", "KOTA SAWAH LUNTO", "Gastroenterologi dan hepatologi", 0
+"SUMATERA BARAT", "KOTA SOLOK", "Endokrinologi", 0
+"SUMATERA BARAT", "KOTA SOLOK", "Gastroenterologi dan hepatologi", 0
+"SUMATERA BARAT", "LIMA PULUH KOTA", "Endokrinologi", 0
+"SUMATERA BARAT", "LIMA PULUH KOTA", "Gastroenterologi dan hepatologi", 0
+"SUMATERA BARAT", "PADANG PARIAMAN", "Endokrinologi", 0
+"SUMATERA BARAT", "PADANG PARIAMAN", "Gastroenterologi dan hepatologi", 0
+"SUMATERA BARAT", "PASAMAN", "Dermatologi / kulit dan kelamin", 0
+"SUMATERA BARAT", "PASAMAN", "Gastroenterologi dan hepatologi", 0
+"SUMATERA BARAT", "PASAMAN BARAT", "Gastroenterologi dan hepatologi", 0
+"SUMATERA BARAT", "PESISIR SELATAN", "Endokrinologi", 0
+"SUMATERA BARAT", "PESISIR SELATAN", "Gastroenterologi dan hepatologi", 0
+"SUMATERA BARAT", "SIJUNJUNG", "Endokrinologi", 0
+"SUMATERA BARAT", "SIJUNJUNG", "Gastroenterologi dan hepatologi", 0
+"SUMATERA BARAT", "SOLOK", "Endokrinologi", 0
+"SUMATERA BARAT", "SOLOK", "Gastroenterologi dan hepatologi", 0
+"SUMATERA BARAT", "SOLOK SELATAN", "Endokrinologi", 0
+"SUMATERA BARAT", "SOLOK SELATAN", "Gastroenterologi dan hepatologi", 0
+"SUMATERA BARAT", "TANAH DATAR", "Endokrinologi", 0
+"SUMATERA BARAT", "TANAH DATAR", "Gastroenterologi dan hepatologi", 0
+"SUMATERA SELATAN", "BANYUASIN", "Gastroenterologi dan hepatologi", 0
+"SUMATERA SELATAN", "EMPAT LAWANG", "Dermatologi / kulit dan kelamin", 0
+"SUMATERA SELATAN", "EMPAT LAWANG", "Endokrinologi", 0
+"SUMATERA SELATAN", "KOTA LUBUK LINGGAU", "Endokrinologi", 0
+"SUMATERA SELATAN", "KOTA LUBUK LINGGAU", "Gastroenterologi dan hepatologi", 0
+"SUMATERA SELATAN", "KOTA PAGAR ALAM", "Endokrinologi", 0
+"SUMATERA SELATAN", "KOTA PAGAR ALAM", "Gastroenterologi dan hepatologi", 0
+"SUMATERA SELATAN", "KOTA PRABUMULIH", "Endokrinologi", 0
+"SUMATERA SELATAN", "KOTA PRABUMULIH", "Gastroenterologi dan hepatologi", 0
+"SUMATERA SELATAN", "LAHAT", "Endokrinologi", 0
+"SUMATERA SELATAN", "LAHAT", "Gastroenterologi dan hepatologi", 0
+"SUMATERA SELATAN", "MUARA ENIM", "Endokrinologi", 0
+"SUMATERA SELATAN", "MUARA ENIM", "Gastroenterologi dan hepatologi", 0
+"SUMATERA SELATAN", "MUSI BANYUASIN", "Endokrinologi", 0
+"SUMATERA SELATAN", "MUSI RAWAS", "Gastroenterologi dan hepatologi", 0
+"SUMATERA SELATAN", "MUSI RAWAS UTARA", "Endokrinologi", 0
+"SUMATERA SELATAN", "MUSI RAWAS UTARA", "Gastroenterologi dan hepatologi", 0
+"SUMATERA SELATAN", "OGAN ILIR", "Endokrinologi", 0
+"SUMATERA SELATAN", "OGAN ILIR", "Gastroenterologi dan hepatologi", 0
+"SUMATERA SELATAN", "OGAN KOMERING ILIR", "Endokrinologi", 0
+"SUMATERA SELATAN", "OGAN KOMERING ILIR", "Gastroenterologi dan hepatologi", 0
+"SUMATERA SELATAN", "OGAN KOMERING ULU SELATAN", "Dermatologi / kulit dan kelamin", 0
+"SUMATERA SELATAN", "OGAN KOMERING ULU SELATAN", "Endokrinologi", 0
+"SUMATERA SELATAN", "OGAN KOMERING ULU SELATAN", "Gastroenterologi dan hepatologi", 0
+"SUMATERA SELATAN", "OGAN KOMERING ULU TIMUR", "Endokrinologi", 0
+"SUMATERA SELATAN", "OGAN KOMERING ULU TIMUR", "Gastroenterologi dan hepatologi", 0
+"SUMATERA SELATAN", "PENUKAL ABAB LEMATANG ILIR", "Dermatologi / kulit dan kelamin", 0
+"SUMATERA SELATAN", "PENUKAL ABAB LEMATANG ILIR", "Endokrinologi", 0
+"SUMATERA SELATAN", "PENUKAL ABAB LEMATANG ILIR", "Gastroenterologi dan hepatologi", 0
+"SUMATERA UTARA", "BATU BARA", "Endokrinologi", 0
+"SUMATERA UTARA", "DAIRI", "Dermatologi / kulit dan kelamin", 0
+"SUMATERA UTARA", "DAIRI", "Endokrinologi", 0
+"SUMATERA UTARA", "DAIRI", "Gastroenterologi dan hepatologi", 0
+"SUMATERA UTARA", "HUMBANG HASUNDUTAN", "Endokrinologi", 0
+"SUMATERA UTARA", "HUMBANG HASUNDUTAN", "Gastroenterologi dan hepatologi", 0
+"SUMATERA UTARA", "KARO", "Endokrinologi", 0
+"SUMATERA UTARA", "KARO", "Gastroenterologi dan hepatologi", 0
+"SUMATERA UTARA", "KOTA BINJAI", "Endokrinologi", 0
+"SUMATERA UTARA", "KOTA GUNUNGSITOLI", "Dermatologi / kulit dan kelamin", 0
+"SUMATERA UTARA", "KOTA GUNUNGSITOLI", "Endokrinologi", 0
+"SUMATERA UTARA", "KOTA GUNUNGSITOLI", "Gastroenterologi dan hepatologi", 0
+"SUMATERA UTARA", "KOTA PADANG SIDEMPUAN", "Gastroenterologi dan hepatologi", 0
+"SUMATERA UTARA", "KOTA TANJUNG BALAI", "Endokrinologi", 0
+"SUMATERA UTARA", "KOTA TANJUNG BALAI", "Gastroenterologi dan hepatologi", 0
+"SUMATERA UTARA", "KOTA TEBING TINGGI", "Endokrinologi", 0
+"SUMATERA UTARA", "KOTA TEBING TINGGI", "Gastroenterologi dan hepatologi", 0
+"SUMATERA UTARA", "LABUHAN BATU", "Endokrinologi", 0
+"SUMATERA UTARA", "LABUHAN BATU", "Gastroenterologi dan hepatologi", 0
+"SUMATERA UTARA", "LABUHAN BATU SELATAN", "Endokrinologi", 0
+"SUMATERA UTARA", "LABUHAN BATU SELATAN", "Gastroenterologi dan hepatologi", 0
+"SUMATERA UTARA", "LABUHAN BATU UTARA", "Endokrinologi", 0
+"SUMATERA UTARA", "LABUHAN BATU UTARA", "Gastroenterologi dan hepatologi", 0
+"SUMATERA UTARA", "LANGKAT", "Gastroenterologi dan hepatologi", 0
+"SUMATERA UTARA", "MANDAILING NATAL", "Endokrinologi", 0
+"SUMATERA UTARA", "MANDAILING NATAL", "Gastroenterologi dan hepatologi", 0
+"SUMATERA UTARA", "NIAS", "Dermatologi / kulit dan kelamin", 0
+"SUMATERA UTARA", "NIAS", "Endokrinologi", 0
+"SUMATERA UTARA", "NIAS", "Gastroenterologi dan hepatologi", 0
+"SUMATERA UTARA", "NIAS BARAT", "Dermatologi / kulit dan kelamin", 0
+"SUMATERA UTARA", "NIAS BARAT", "Endokrinologi", 0
+"SUMATERA UTARA", "NIAS BARAT", "Gastroenterologi dan hepatologi", 0
+"SUMATERA UTARA", "NIAS SELATAN", "Dermatologi / kulit dan kelamin", 0
+"SUMATERA UTARA", "NIAS SELATAN", "Endokrinologi", 0
+"SUMATERA UTARA", "NIAS SELATAN", "Gastroenterologi dan hepatologi", 0
+"SUMATERA UTARA", "NIAS UTARA", "Dermatologi / kulit dan kelamin", 0
+"SUMATERA UTARA", "NIAS UTARA", "Endokrinologi", 0
+"SUMATERA UTARA", "NIAS UTARA", "Gastroenterologi dan hepatologi", 0
+"SUMATERA UTARA", "PADANG LAWAS", "Endokrinologi", 0
+"SUMATERA UTARA", "PADANG LAWAS", "Gastroenterologi dan hepatologi", 0
+"SUMATERA UTARA", "PADANG LAWAS UTARA", "Endokrinologi", 0
+"SUMATERA UTARA", "PAKPAK BHARAT", "Dermatologi / kulit dan kelamin", 0
+"SUMATERA UTARA", "PAKPAK BHARAT", "Endokrinologi", 0
+"SUMATERA UTARA", "PAKPAK BHARAT", "Gastroenterologi dan hepatologi", 0
+"SUMATERA UTARA", "SAMOSIR", "Dermatologi / kulit dan kelamin", 0
+"SUMATERA UTARA", "SAMOSIR", "Endokrinologi", 0
+"SUMATERA UTARA", "SAMOSIR", "Gastroenterologi dan hepatologi", 0
+"SUMATERA UTARA", "SERDANG BEDAGAI", "Endokrinologi", 0
+"SUMATERA UTARA", "SERDANG BEDAGAI", "Gastroenterologi dan hepatologi", 0
+"SUMATERA UTARA", "SIMALUNGUN", "Dermatologi / kulit dan kelamin", 0
+"SUMATERA UTARA", "SIMALUNGUN", "Endokrinologi", 0
+"SUMATERA UTARA", "SIMALUNGUN", "Gastroenterologi dan hepatologi", 0
+"SUMATERA UTARA", "TAPANULI SELATAN", "Dermatologi / kulit dan kelamin", 0
+"SUMATERA UTARA", "TAPANULI SELATAN", "Endokrinologi", 0
+"SUMATERA UTARA", "TAPANULI SELATAN", "Gastroenterologi dan hepatologi", 0
+"SUMATERA UTARA", "TAPANULI TENGAH", "Endokrinologi", 0
+"SUMATERA UTARA", "TAPANULI TENGAH", "Gastroenterologi dan hepatologi", 0
+"SUMATERA UTARA", "TOBA SAMOSIR", "Dermatologi / kulit dan kelamin", 0
+"SUMATERA UTARA", "TOBA SAMOSIR", "Endokrinologi", 0
+"YOGYAKARTA", "KULON PROGO", "Endokrinologi", 0
+"ACEH", "ACEH BARAT", "Dermatologi / kulit dan kelamin", 1
+"ACEH", "ACEH BARAT", "Gastroenterologi dan hepatologi", 1
+"ACEH", "ACEH BARAT DAYA", "Dermatologi / kulit dan kelamin", 1
+"ACEH", "ACEH BARAT DAYA", "Endokrinologi", 1
+"ACEH", "ACEH BARAT DAYA", "Gastroenterologi dan hepatologi", 1
+"ACEH", "ACEH BESAR", "Gastroenterologi dan hepatologi", 1
+"ACEH", "ACEH SELATAN", "Dermatologi / kulit dan kelamin", 1
+"ACEH", "ACEH SELATAN", "Endokrinologi", 1
+"ACEH", "ACEH TAMIANG", "Dermatologi / kulit dan kelamin", 1
+"ACEH", "ACEH TENGAH", "Dermatologi / kulit dan kelamin", 1
+"ACEH", "ACEH TENGAH", "Endokrinologi", 1
+"ACEH", "ACEH TIMUR", "Dermatologi / kulit dan kelamin", 1
+"ACEH", "ACEH UTARA", "Dermatologi / kulit dan kelamin", 1
+"ACEH", "BENER MERIAH", "Endokrinologi", 1
+"ACEH", "BENER MERIAH", "Gastroenterologi dan hepatologi", 1
+"ACEH", "GAYO LUES", "Endokrinologi", 1
+"ACEH", "KOTA LANGSA", "Dermatologi / kulit dan kelamin", 1
+"ACEH", "KOTA LANGSA", "Gastroenterologi dan hepatologi", 1
+"ACEH", "KOTA LHOKSEUMAWE", "Gastroenterologi dan hepatologi", 1
+"ACEH", "KOTA SABANG", "Dermatologi / kulit dan kelamin", 1
+"ACEH", "KOTA SUBULUSSALAM", "Dermatologi / kulit dan kelamin", 1
+"ACEH", "NAGAN RAYA", "Endokrinologi", 1
+"ACEH", "NAGAN RAYA", "Gastroenterologi dan hepatologi", 1
+"ACEH", "PIDIE JAYA", "Dermatologi / kulit dan kelamin", 1
+"BALI", "BANGLI", "Endokrinologi", 1
+"BALI", "BANGLI", "Gastroenterologi dan hepatologi", 1
+"BALI", "GIANYAR", "Gastroenterologi dan hepatologi", 1
+"BALI", "JEMBRANA", "Endokrinologi", 1
+"BALI", "KARANGASEM", "Dermatologi / kulit dan kelamin", 1
+"BALI", "KLUNGKUNG", "Endokrinologi", 1
+"BALI", "KLUNGKUNG", "Gastroenterologi dan hepatologi", 1
+"BANTEN", "LEBAK", "Endokrinologi", 1
+"BANTEN", "PANDEGLANG", "Gastroenterologi dan hepatologi", 1
+"BANTEN", "SERANG", "Gastroenterologi dan hepatologi", 1
+"BENGKULU", "BENGKULU UTARA", "Dermatologi / kulit dan kelamin", 1
+"BENGKULU", "KEPAHIANG", "Dermatologi / kulit dan kelamin", 1
+"BENGKULU", "KOTA BENGKULU", "Gastroenterologi dan hepatologi", 1
+"BENGKULU", "MUKO MUKO", "Dermatologi / kulit dan kelamin", 1
+"BENGKULU", "REJANG LEBONG", "Dermatologi / kulit dan kelamin", 1
+"BENGKULU", "REJANG LEBONG", "Endokrinologi", 1
+"GORONTALO", "BONE BOLANGO", "Dermatologi / kulit dan kelamin", 1
+"GORONTALO", "GORONTALO", "Endokrinologi", 1
+"GORONTALO", "POHUWATO", "Dermatologi / kulit dan kelamin", 1
+"JAMBI", "BUNGO", "Dermatologi / kulit dan kelamin", 1
+"JAMBI", "MUARO JAMBI", "Endokrinologi", 1
+"JAMBI", "MUARO JAMBI", "Gastroenterologi dan hepatologi", 1
+"JAMBI", "TANJUNG JABUNG BARAT", "Dermatologi / kulit dan kelamin", 1
+"JAMBI", "TANJUNG JABUNG TIMUR", "Dermatologi / kulit dan kelamin", 1
+"JAMBI", "TANJUNG JABUNG TIMUR", "Endokrinologi", 1
+"JAMBI", "TANJUNG JABUNG TIMUR", "Gastroenterologi dan hepatologi", 1
+"JAWA BARAT", "BANDUNG", "Gastroenterologi dan hepatologi", 1
+"JAWA BARAT", "CIAMIS", "Dermatologi / kulit dan kelamin", 1
+"JAWA BARAT", "CIANJUR", "Gastroenterologi dan hepatologi", 1
+"JAWA BARAT", "CIREBON", "Gastroenterologi dan hepatologi", 1
+"JAWA BARAT", "GARUT", "Endokrinologi", 1
+"JAWA BARAT", "GARUT", "Gastroenterologi dan hepatologi", 1
+"JAWA BARAT", "INDRAMAYU", "Endokrinologi", 1
+"JAWA BARAT", "INDRAMAYU", "Gastroenterologi dan hepatologi", 1
+"JAWA BARAT", "KOTA BANJAR", "Gastroenterologi dan hepatologi", 1
+"JAWA BARAT", "KOTA CIREBON", "Endokrinologi", 1
+"JAWA BARAT", "KOTA SUKABUMI", "Endokrinologi", 1
+"JAWA BARAT", "KOTA TASIKMALAYA", "Endokrinologi", 1
+"JAWA BARAT", "KOTA TASIKMALAYA", "Gastroenterologi dan hepatologi", 1
+"JAWA BARAT", "KUNINGAN", "Endokrinologi", 1
+"JAWA BARAT", "KUNINGAN", "Gastroenterologi dan hepatologi", 1
+"JAWA BARAT", "PANGANDARAN", "Dermatologi / kulit dan kelamin", 1
+"JAWA BARAT", "PURWAKARTA", "Endokrinologi", 1
+"JAWA BARAT", "SUBANG", "Endokrinologi", 1
+"JAWA BARAT", "SUBANG", "Gastroenterologi dan hepatologi", 1
+"JAWA BARAT", "SUKABUMI", "Endokrinologi", 1
+"JAWA BARAT", "SUKABUMI", "Gastroenterologi dan hepatologi", 1
+"JAWA BARAT", "SUMEDANG", "Endokrinologi", 1
+"JAWA BARAT", "SUMEDANG", "Gastroenterologi dan hepatologi", 1
+"JAWA BARAT", "TASIKMALAYA", "Dermatologi / kulit dan kelamin", 1
+"JAWA BARAT", "TASIKMALAYA", "Endokrinologi", 1
+"JAWA BARAT", "TASIKMALAYA", "Gastroenterologi dan hepatologi", 1
+"JAWA TENGAH", "BANJARNEGARA", "Endokrinologi", 1
+"JAWA TENGAH", "BANJARNEGARA", "Gastroenterologi dan hepatologi", 1
+"JAWA TENGAH", "CILACAP", "Endokrinologi", 1
+"JAWA TENGAH", "GROBOGAN", "Endokrinologi", 1
+"JAWA TENGAH", "KARANGANYAR", "Endokrinologi", 1
+"JAWA TENGAH", "KARANGANYAR", "Gastroenterologi dan hepatologi", 1
+"JAWA TENGAH", "KEBUMEN", "Endokrinologi", 1
+"JAWA TENGAH", "KENDAL", "Gastroenterologi dan hepatologi", 1
+"JAWA TENGAH", "KOTA MAGELANG", "Gastroenterologi dan hepatologi", 1
+"JAWA TENGAH", "KOTA PEKALONGAN", "Endokrinologi", 1
+"JAWA TENGAH", "KOTA PEKALONGAN", "Gastroenterologi dan hepatologi", 1
+"JAWA TENGAH", "KOTA SALATIGA", "Endokrinologi", 1
+"JAWA TENGAH", "KOTA SALATIGA", "Gastroenterologi dan hepatologi", 1
+"JAWA TENGAH", "KOTA TEGAL", "Gastroenterologi dan hepatologi", 1
+"JAWA TENGAH", "KUDUS", "Gastroenterologi dan hepatologi", 1
+"JAWA TENGAH", "PATI", "Endokrinologi", 1
+"JAWA TENGAH", "PURBALINGGA", "Gastroenterologi dan hepatologi", 1
+"JAWA TENGAH", "PURWOREJO", "Endokrinologi", 1
+"JAWA TENGAH", "PURWOREJO", "Gastroenterologi dan hepatologi", 1
+"JAWA TENGAH", "REMBANG", "Dermatologi / kulit dan kelamin", 1
+"JAWA TENGAH", "REMBANG", "Gastroenterologi dan hepatologi", 1
+"JAWA TENGAH", "TEMANGGUNG", "Endokrinologi", 1
+"JAWA TENGAH", "WONOGIRI", "Endokrinologi", 1
+"JAWA TENGAH", "WONOSOBO", "Endokrinologi", 1
+"JAWA TIMUR", "BANYUWANGI", "Endokrinologi", 1
+"JAWA TIMUR", "BANYUWANGI", "Gastroenterologi dan hepatologi", 1
+"JAWA TIMUR", "BLITAR", "Endokrinologi", 1
+"JAWA TIMUR", "BLITAR", "Gastroenterologi dan hepatologi", 1
+"JAWA TIMUR", "BOJONEGORO", "Gastroenterologi dan hepatologi", 1
+"JAWA TIMUR", "BONDOWOSO", "Endokrinologi", 1
+"JAWA TIMUR", "BONDOWOSO", "Gastroenterologi dan hepatologi", 1
+"JAWA TIMUR", "JEMBER", "Endokrinologi", 1
+"JAWA TIMUR", "JEMBER", "Gastroenterologi dan hepatologi", 1
+"JAWA TIMUR", "KOTA BATU", "Endokrinologi", 1
+"JAWA TIMUR", "KOTA BLITAR", "Endokrinologi", 1
+"JAWA TIMUR", "KOTA KEDIRI", "Endokrinologi", 1
+"JAWA TIMUR", "KOTA KEDIRI", "Gastroenterologi dan hepatologi", 1
+"JAWA TIMUR", "KOTA MOJOKERTO", "Endokrinologi", 1
+"JAWA TIMUR", "KOTA MOJOKERTO", "Gastroenterologi dan hepatologi", 1
+"JAWA TIMUR", "KOTA PASURUAN", "Dermatologi / kulit dan kelamin", 1
+"JAWA TIMUR", "KOTA PROBOLINGGO", "Gastroenterologi dan hepatologi", 1
+"JAWA TIMUR", "LAMONGAN", "Endokrinologi", 1
+"JAWA TIMUR", "MADIUN", "Endokrinologi", 1
+"JAWA TIMUR", "MADIUN", "Gastroenterologi dan hepatologi", 1
+"JAWA TIMUR", "MAGETAN", "Dermatologi / kulit dan kelamin", 1
+"JAWA TIMUR", "MAGETAN", "Endokrinologi", 1
+"JAWA TIMUR", "MALANG", "Endokrinologi", 1
+"JAWA TIMUR", "MOJOKERTO", "Endokrinologi", 1
+"JAWA TIMUR", "MOJOKERTO", "Gastroenterologi dan hepatologi", 1
+"JAWA TIMUR", "NGANJUK", "Endokrinologi", 1
+"JAWA TIMUR", "NGANJUK", "Gastroenterologi dan hepatologi", 1
+"JAWA TIMUR", "NGAWI", "Gastroenterologi dan hepatologi", 1
+"JAWA TIMUR", "PACITAN", "Dermatologi / kulit dan kelamin", 1
+"JAWA TIMUR", "PACITAN", "Endokrinologi", 1
+"JAWA TIMUR", "PACITAN", "Gastroenterologi dan hepatologi", 1
+"JAWA TIMUR", "PAMEKASAN", "Dermatologi / kulit dan kelamin", 1
+"JAWA TIMUR", "PROBOLINGGO", "Gastroenterologi dan hepatologi", 1
+"JAWA TIMUR", "SAMPANG", "Dermatologi / kulit dan kelamin", 1
+"JAWA TIMUR", "SUMENEP", "Endokrinologi", 1
+"JAWA TIMUR", "SUMENEP", "Gastroenterologi dan hepatologi", 1
+"JAWA TIMUR", "TRENGGALEK", "Dermatologi / kulit dan kelamin", 1
+"JAWA TIMUR", "TUBAN", "Endokrinologi", 1
+"JAWA TIMUR", "TUBAN", "Gastroenterologi dan hepatologi", 1
+"JAWA TIMUR", "TULUNGAGUNG", "Endokrinologi", 1
+"JAWA TIMUR", "TULUNGAGUNG", "Gastroenterologi dan hepatologi", 1
+"KALIMANTAN BARAT", "KUBU RAYA", "Dermatologi / kulit dan kelamin", 1
+"KALIMANTAN BARAT", "MEMPAWAH", "Dermatologi / kulit dan kelamin", 1
+"KALIMANTAN BARAT", "MEMPAWAH", "Endokrinologi", 1
+"KALIMANTAN BARAT", "MEMPAWAH", "Gastroenterologi dan hepatologi", 1
+"KALIMANTAN BARAT", "SAMBAS", "Dermatologi / kulit dan kelamin", 1
+"KALIMANTAN BARAT", "SINTANG", "Dermatologi / kulit dan kelamin", 1
+"KALIMANTAN BARAT", "SINTANG", "Endokrinologi", 1
+"KALIMANTAN BARAT", "SINTANG", "Gastroenterologi dan hepatologi", 1
+"KALIMANTAN SELATAN", "BALANGAN", "Dermatologi / kulit dan kelamin", 1
+"KALIMANTAN SELATAN", "BANJAR", "Endokrinologi", 1
+"KALIMANTAN SELATAN", "BANJAR", "Gastroenterologi dan hepatologi", 1
+"KALIMANTAN SELATAN", "BARITO KUALA", "Dermatologi / kulit dan kelamin", 1
+"KALIMANTAN SELATAN", "HULU SUNGAI SELATAN", "Dermatologi / kulit dan kelamin", 1
+"KALIMANTAN SELATAN", "HULU SUNGAI SELATAN", "Endokrinologi", 1
+"KALIMANTAN SELATAN", "HULU SUNGAI SELATAN", "Gastroenterologi dan hepatologi", 1
+"KALIMANTAN SELATAN", "HULU SUNGAI TENGAH", "Dermatologi / kulit dan kelamin", 1
+"KALIMANTAN SELATAN", "HULU SUNGAI TENGAH", "Endokrinologi", 1
+"KALIMANTAN SELATAN", "HULU SUNGAI TENGAH", "Gastroenterologi dan hepatologi", 1
+"KALIMANTAN SELATAN", "HULU SUNGAI UTARA", "Dermatologi / kulit dan kelamin", 1
+"KALIMANTAN SELATAN", "TABALONG", "Dermatologi / kulit dan kelamin", 1
+"KALIMANTAN SELATAN", "TABALONG", "Endokrinologi", 1
+"KALIMANTAN SELATAN", "TABALONG", "Gastroenterologi dan hepatologi", 1
+"KALIMANTAN SELATAN", "TANAH BUMBU", "Dermatologi / kulit dan kelamin", 1
+"KALIMANTAN SELATAN", "TANAH LAUT", "Dermatologi / kulit dan kelamin", 1
+"KALIMANTAN SELATAN", "TAPIN", "Dermatologi / kulit dan kelamin", 1
+"KALIMANTAN TENGAH", "BARITO SELATAN", "Dermatologi / kulit dan kelamin", 1
+"KALIMANTAN TENGAH", "BARITO UTARA", "Dermatologi / kulit dan kelamin", 1
+"KALIMANTAN TENGAH", "KOTA PALANGKA RAYA", "Gastroenterologi dan hepatologi", 1
+"KALIMANTAN TENGAH", "KOTAWARINGIN BARAT", "Dermatologi / kulit dan kelamin", 1
+"KALIMANTAN TENGAH", "KOTAWARINGIN BARAT", "Endokrinologi", 1
+"KALIMANTAN TENGAH", "KOTAWARINGIN BARAT", "Gastroenterologi dan hepatologi", 1
+"KALIMANTAN TENGAH", "KOTAWARINGIN TIMUR", "Dermatologi / kulit dan kelamin", 1
+"KALIMANTAN TENGAH", "KOTAWARINGIN TIMUR", "Endokrinologi", 1
+"KALIMANTAN TENGAH", "KOTAWARINGIN TIMUR", "Gastroenterologi dan hepatologi", 1
+"KALIMANTAN TENGAH", "PULANG PISAU", "Dermatologi / kulit dan kelamin", 1
+"KALIMANTAN TIMUR", "BERAU", "Dermatologi / kulit dan kelamin", 1
+"KALIMANTAN TIMUR", "BERAU", "Endokrinologi", 1
+"KALIMANTAN TIMUR", "BERAU", "Gastroenterologi dan hepatologi", 1
+"KALIMANTAN TIMUR", "KOTA BALIKPAPAN", "Gastroenterologi dan hepatologi", 1
+"KALIMANTAN TIMUR", "KOTA BONTANG", "Gastroenterologi dan hepatologi", 1
+"KALIMANTAN TIMUR", "KUTAI KARTANEGARA", "Endokrinologi", 1
+"KALIMANTAN TIMUR", "PASER", "Dermatologi / kulit dan kelamin", 1
+"KALIMANTAN TIMUR", "PENAJAM PASER UTARA", "Dermatologi / kulit dan kelamin", 1
+"KALIMANTAN UTARA", "BULUNGAN", "Dermatologi / kulit dan kelamin", 1
+"KALIMANTAN UTARA", "KOTA TARAKAN", "Gastroenterologi dan hepatologi", 1
+"KALIMANTAN UTARA", "MALINAU", "Dermatologi / kulit dan kelamin", 1
+"KALIMANTAN UTARA", "NUNUKAN", "Dermatologi / kulit dan kelamin", 1
+"KALIMANTAN UTARA", "NUNUKAN", "Endokrinologi", 1
+"KEPULAUAN BANGKA BELITUNG", "BANGKA BARAT", "Dermatologi / kulit dan kelamin", 1
+"KEPULAUAN BANGKA BELITUNG", "BANGKA SELATAN", "Dermatologi / kulit dan kelamin", 1
+"KEPULAUAN BANGKA BELITUNG", "BANGKA TENGAH", "Gastroenterologi dan hepatologi", 1
+"KEPULAUAN BANGKA BELITUNG", "KOTA PANGKAL PINANG", "Endokrinologi", 1
+"KEPULAUAN RIAU", "BINTAN", "Dermatologi / kulit dan kelamin", 1
+"LAMPUNG", "LAMPUNG SELATAN", "Dermatologi / kulit dan kelamin", 1
+"LAMPUNG", "LAMPUNG TENGAH", "Gastroenterologi dan hepatologi", 1
+"LAMPUNG", "LAMPUNG UTARA", "Endokrinologi", 1
+"LAMPUNG", "LAMPUNG UTARA", "Gastroenterologi dan hepatologi", 1
+"LAMPUNG", "PESAWARAN", "Endokrinologi", 1
+"LAMPUNG", "PRINGSEWU", "Endokrinologi", 1
+"LAMPUNG", "TULANG BAWANG BARAT", "Endokrinologi", 1
+"LAMPUNG", "WAY KANAN", "Dermatologi / kulit dan kelamin", 1
+"MALUKU", "BURU", "Endokrinologi", 1
+"MALUKU", "KOTA AMBON", "Endokrinologi", 1
+"MALUKU", "KOTA AMBON", "Gastroenterologi dan hepatologi", 1
+"MALUKU", "MALUKU TENGAH", "Dermatologi / kulit dan kelamin", 1
+"MALUKU", "MALUKU TENGAH", "Endokrinologi", 1
+"MALUKU", "MALUKU TENGAH", "Gastroenterologi dan hepatologi", 1
+"MALUKU", "MALUKU TENGGARA", "Dermatologi / kulit dan kelamin", 1
+"MALUKU", "MALUKU TENGGARA", "Gastroenterologi dan hepatologi", 1
+"MALUKU", "SERAM BAGIAN TIMUR", "Dermatologi / kulit dan kelamin", 1
+"MALUKU UTARA", "HALMAHERA TIMUR", "Endokrinologi", 1
+"MALUKU UTARA", "HALMAHERA UTARA", "Dermatologi / kulit dan kelamin", 1
+"MALUKU UTARA", "HALMAHERA UTARA", "Endokrinologi", 1
+"MALUKU UTARA", "HALMAHERA UTARA", "Gastroenterologi dan hepatologi", 1
+"MALUKU UTARA", "KEPULAUAN SULA", "Dermatologi / kulit dan kelamin", 1
+"MALUKU UTARA", "KOTA TIDORE KEPULAUAN", "Endokrinologi", 1
+"NUSA TENGGARA BARAT", "LOMBOK BARAT", "Dermatologi / kulit dan kelamin", 1
+"NUSA TENGGARA BARAT", "LOMBOK TENGAH", "Dermatologi / kulit dan kelamin", 1
+"NUSA TENGGARA BARAT", "LOMBOK TENGAH", "Gastroenterologi dan hepatologi", 1
+"NUSA TENGGARA BARAT", "LOMBOK TIMUR", "Dermatologi / kulit dan kelamin", 1
+"NUSA TENGGARA BARAT", "SUMBAWA", "Dermatologi / kulit dan kelamin", 1
+"NUSA TENGGARA BARAT", "SUMBAWA", "Endokrinologi", 1
+"NUSA TENGGARA BARAT", "SUMBAWA", "Gastroenterologi dan hepatologi", 1
+"NUSA TENGGARA BARAT", "SUMBAWA BARAT", "Endokrinologi", 1
+"NUSA TENGGARA TIMUR", "KOTA KUPANG", "Gastroenterologi dan hepatologi", 1
+"NUSA TENGGARA TIMUR", "KUPANG", "Dermatologi / kulit dan kelamin", 1
+"NUSA TENGGARA TIMUR", "MANGGARAI", "Dermatologi / kulit dan kelamin", 1
+"NUSA TENGGARA TIMUR", "NGADA", "Dermatologi / kulit dan kelamin", 1
+"NUSA TENGGARA TIMUR", "SIKKA", "Endokrinologi", 1
+"NUSA TENGGARA TIMUR", "SUMBA BARAT", "Dermatologi / kulit dan kelamin", 1
+"NUSA TENGGARA TIMUR", "SUMBA BARAT DAYA", "Dermatologi / kulit dan kelamin", 1
+"PAPUA", "BIAK NUMFOR", "Dermatologi / kulit dan kelamin", 1
+"PAPUA", "JAYAPURA", "Gastroenterologi dan hepatologi", 1
+"PAPUA", "KEPULAUAN YAPEN", "Dermatologi / kulit dan kelamin", 1
+"PAPUA", "KOTA JAYAPURA", "Endokrinologi", 1
+"PAPUA", "SUPIORI", "Dermatologi / kulit dan kelamin", 1
+"PAPUA BARAT", "FAKFAK", "Endokrinologi", 1
+"PAPUA BARAT", "TELUK BINTUNI", "Dermatologi / kulit dan kelamin", 1
+"PAPUA BARAT DAYA", "SORONG", "Dermatologi / kulit dan kelamin", 1
+"PAPUA BARAT DAYA", "SORONG SELATAN", "Dermatologi / kulit dan kelamin", 1
+"PAPUA BARAT DAYA", "SORONG SELATAN", "Endokrinologi", 1
+"PAPUA BARAT DAYA", "SORONG SELATAN", "Gastroenterologi dan hepatologi", 1
+"PAPUA PEGUNUNGAN", "JAYAWIJAYA", "Dermatologi / kulit dan kelamin", 1
+"PAPUA PEGUNUNGAN", "NDUGA", "Dermatologi / kulit dan kelamin", 1
+"PAPUA SELATAN", "MERAUKE", "Endokrinologi", 1
+"PAPUA SELATAN", "MERAUKE", "Gastroenterologi dan hepatologi", 1
+"PAPUA TENGAH", "MIMIKA", "Dermatologi / kulit dan kelamin", 1
+"PAPUA TENGAH", "MIMIKA", "Endokrinologi", 1
+"PAPUA TENGAH", "MIMIKA", "Gastroenterologi dan hepatologi", 1
+"PAPUA TENGAH", "NABIRE", "Dermatologi / kulit dan kelamin", 1
+"PAPUA TENGAH", "NABIRE", "Endokrinologi", 1
+"PAPUA TENGAH", "PUNCAK JAYA", "Dermatologi / kulit dan kelamin", 1
+"RIAU", "BENGKALIS", "Endokrinologi", 1
+"RIAU", "INDRAGIRI HILIR", "Dermatologi / kulit dan kelamin", 1
+"RIAU", "KOTA DUMAI", "Endokrinologi", 1
+"RIAU", "KUANTAN SINGINGI", "Dermatologi / kulit dan kelamin", 1
+"RIAU", "PELALAWAN", "Dermatologi / kulit dan kelamin", 1
+"RIAU", "ROKAN HILIR", "Dermatologi / kulit dan kelamin", 1
+"RIAU", "ROKAN HULU", "Endokrinologi", 1
+"RIAU", "SIAK", "Dermatologi / kulit dan kelamin", 1
+"SULAWESI BARAT", "MAJENE", "Dermatologi / kulit dan kelamin", 1
+"SULAWESI BARAT", "MAMUJU", "Endokrinologi", 1
+"SULAWESI SELATAN", "BANTAENG", "Dermatologi / kulit dan kelamin", 1
+"SULAWESI SELATAN", "BARRU", "Dermatologi / kulit dan kelamin", 1
+"SULAWESI SELATAN", "BARRU", "Gastroenterologi dan hepatologi", 1
+"SULAWESI SELATAN", "BONE", "Endokrinologi", 1
+"SULAWESI SELATAN", "BONE", "Gastroenterologi dan hepatologi", 1
+"SULAWESI SELATAN", "BULUKUMBA", "Dermatologi / kulit dan kelamin", 1
+"SULAWESI SELATAN", "BULUKUMBA", "Endokrinologi", 1
+"SULAWESI SELATAN", "BULUKUMBA", "Gastroenterologi dan hepatologi", 1
+"SULAWESI SELATAN", "GOWA", "Endokrinologi", 1
+"SULAWESI SELATAN", "GOWA", "Gastroenterologi dan hepatologi", 1
+"SULAWESI SELATAN", "JENEPONTO", "Endokrinologi", 1
+"SULAWESI SELATAN", "JENEPONTO", "Gastroenterologi dan hepatologi", 1
+"SULAWESI SELATAN", "KOTA PARE-PARE", "Endokrinologi", 1
+"SULAWESI SELATAN", "KOTA PARE-PARE", "Gastroenterologi dan hepatologi", 1
+"SULAWESI SELATAN", "LUWU", "Dermatologi / kulit dan kelamin", 1
+"SULAWESI SELATAN", "LUWU TIMUR", "Dermatologi / kulit dan kelamin", 1
+"SULAWESI SELATAN", "LUWU TIMUR", "Endokrinologi", 1
+"SULAWESI SELATAN", "LUWU TIMUR", "Gastroenterologi dan hepatologi", 1
+"SULAWESI SELATAN", "LUWU UTARA", "Dermatologi / kulit dan kelamin", 1
+"SULAWESI SELATAN", "SINJAI", "Dermatologi / kulit dan kelamin", 1
+"SULAWESI SELATAN", "SOPPENG", "Dermatologi / kulit dan kelamin", 1
+"SULAWESI SELATAN", "SOPPENG", "Endokrinologi", 1
+"SULAWESI SELATAN", "TANA TORAJA", "Dermatologi / kulit dan kelamin", 1
+"SULAWESI SELATAN", "TANA TORAJA", "Endokrinologi", 1
+"SULAWESI SELATAN", "TANA TORAJA", "Gastroenterologi dan hepatologi", 1
+"SULAWESI SELATAN", "TORAJA UTARA", "Dermatologi / kulit dan kelamin", 1
+"SULAWESI TENGAH", "BANGGAI", "Dermatologi / kulit dan kelamin", 1
+"SULAWESI TENGAH", "DONGGALA", "Dermatologi / kulit dan kelamin", 1
+"SULAWESI TENGAH", "MOROWALI", "Dermatologi / kulit dan kelamin", 1
+"SULAWESI TENGAH", "MOROWALI UTARA", "Dermatologi / kulit dan kelamin", 1
+"SULAWESI TENGAH", "MOROWALI UTARA", "Endokrinologi", 1
+"SULAWESI TENGAH", "PARIGI MOUTONG", "Dermatologi / kulit dan kelamin", 1
+"SULAWESI TENGAH", "SIGI", "Dermatologi / kulit dan kelamin", 1
+"SULAWESI TENGAH", "TOJO UNA-UNA", "Dermatologi / kulit dan kelamin", 1
+"SULAWESI TENGAH", "TOLI-TOLI", "Dermatologi / kulit dan kelamin", 1
+"SULAWESI TENGGARA", "BOMBANA", "Endokrinologi", 1
+"SULAWESI TENGGARA", "BOMBANA", "Gastroenterologi dan hepatologi", 1
+"SULAWESI TENGGARA", "BUTON UTARA", "Dermatologi / kulit dan kelamin", 1
+"SULAWESI TENGGARA", "KOLAKA", "Dermatologi / kulit dan kelamin", 1
+"SULAWESI TENGGARA", "KOLAKA", "Endokrinologi", 1
+"SULAWESI TENGGARA", "KOLAKA", "Gastroenterologi dan hepatologi", 1
+"SULAWESI TENGGARA", "KOLAKA UTARA", "Dermatologi / kulit dan kelamin", 1
+"SULAWESI TENGGARA", "KONAWE", "Dermatologi / kulit dan kelamin", 1
+"SULAWESI TENGGARA", "KOTA BAU-BAU", "Dermatologi / kulit dan kelamin", 1
+"SULAWESI UTARA", "BOLAANG MONGONDOW", "Dermatologi / kulit dan kelamin", 1
+"SULAWESI UTARA", "KEPULAUAN SANGIHE", "Dermatologi / kulit dan kelamin", 1
+"SULAWESI UTARA", "KEPULAUAN SANGIHE", "Gastroenterologi dan hepatologi", 1
+"SULAWESI UTARA", "KEPULAUAN SIAU TAGULANDANG BIARO", "Dermatologi / kulit dan kelamin", 1
+"SULAWESI UTARA", "KOTA BITUNG", "Endokrinologi", 1
+"SULAWESI UTARA", "KOTA KOTAMOBAGU", "Dermatologi / kulit dan kelamin", 1
+"SULAWESI UTARA", "KOTA TOMOHON", "Gastroenterologi dan hepatologi", 1
+"SULAWESI UTARA", "MINAHASA", "Endokrinologi", 1
+"SULAWESI UTARA", "MINAHASA", "Gastroenterologi dan hepatologi", 1
+"SULAWESI UTARA", "MINAHASA SELATAN", "Dermatologi / kulit dan kelamin", 1
+"SULAWESI UTARA", "MINAHASA UTARA", "Endokrinologi", 1
+"SULAWESI UTARA", "MINAHASA UTARA", "Gastroenterologi dan hepatologi", 1
+"SUMATERA BARAT", "AGAM", "Dermatologi / kulit dan kelamin", 1
+"SUMATERA BARAT", "AGAM", "Endokrinologi", 1
+"SUMATERA BARAT", "AGAM", "Gastroenterologi dan hepatologi", 1
+"SUMATERA BARAT", "DHARMASRAYA", "Dermatologi / kulit dan kelamin", 1
+"SUMATERA BARAT", "KOTA PADANG PANJANG", "Dermatologi / kulit dan kelamin", 1
+"SUMATERA BARAT", "KOTA PARIAMAN", "Endokrinologi", 1
+"SUMATERA BARAT", "KOTA SAWAH LUNTO", "Dermatologi / kulit dan kelamin", 1
+"SUMATERA BARAT", "LIMA PULUH KOTA", "Dermatologi / kulit dan kelamin", 1
+"SUMATERA BARAT", "PADANG PARIAMAN", "Dermatologi / kulit dan kelamin", 1
+"SUMATERA BARAT", "PASAMAN", "Endokrinologi", 1
+"SUMATERA BARAT", "PASAMAN BARAT", "Endokrinologi", 1
+"SUMATERA BARAT", "SIJUNJUNG", "Dermatologi / kulit dan kelamin", 1
+"SUMATERA BARAT", "SOLOK", "Dermatologi / kulit dan kelamin", 1
+"SUMATERA BARAT", "SOLOK SELATAN", "Dermatologi / kulit dan kelamin", 1
+"SUMATERA BARAT", "TANAH DATAR", "Dermatologi / kulit dan kelamin", 1
+"SUMATERA SELATAN", "BANYUASIN", "Endokrinologi", 1
+"SUMATERA SELATAN", "EMPAT LAWANG", "Gastroenterologi dan hepatologi", 1
+"SUMATERA SELATAN", "KOTA LUBUK LINGGAU", "Dermatologi / kulit dan kelamin", 1
+"SUMATERA SELATAN", "KOTA PAGAR ALAM", "Dermatologi / kulit dan kelamin", 1
+"SUMATERA SELATAN", "MUSI BANYUASIN", "Gastroenterologi dan hepatologi", 1
+"SUMATERA SELATAN", "MUSI RAWAS", "Dermatologi / kulit dan kelamin", 1
+"SUMATERA SELATAN", "MUSI RAWAS", "Endokrinologi", 1
+"SUMATERA SELATAN", "MUSI RAWAS UTARA", "Dermatologi / kulit dan kelamin", 1
+"SUMATERA SELATAN", "OGAN KOMERING ILIR", "Dermatologi / kulit dan kelamin", 1
+"SUMATERA SELATAN", "OGAN KOMERING ULU", "Endokrinologi", 1
+"SUMATERA SELATAN", "OGAN KOMERING ULU", "Gastroenterologi dan hepatologi", 1
+"SUMATERA UTARA", "ASAHAN", "Endokrinologi", 1
+"SUMATERA UTARA", "ASAHAN", "Gastroenterologi dan hepatologi", 1
+"SUMATERA UTARA", "BATU BARA", "Gastroenterologi dan hepatologi", 1
+"SUMATERA UTARA", "HUMBANG HASUNDUTAN", "Dermatologi / kulit dan kelamin", 1
+"SUMATERA UTARA", "KOTA BINJAI", "Gastroenterologi dan hepatologi", 1
+"SUMATERA UTARA", "KOTA PADANG SIDEMPUAN", "Dermatologi / kulit dan kelamin", 1
+"SUMATERA UTARA", "KOTA PADANG SIDEMPUAN", "Endokrinologi", 1
+"SUMATERA UTARA", "KOTA PEMATANG SIANTAR", "Endokrinologi", 1
+"SUMATERA UTARA", "KOTA PEMATANG SIANTAR", "Gastroenterologi dan hepatologi", 1
+"SUMATERA UTARA", "KOTA SIBOLGA", "Dermatologi / kulit dan kelamin", 1
+"SUMATERA UTARA", "KOTA TANJUNG BALAI", "Dermatologi / kulit dan kelamin", 1
+"SUMATERA UTARA", "LABUHAN BATU", "Dermatologi / kulit dan kelamin", 1
+"SUMATERA UTARA", "LABUHAN BATU SELATAN", "Dermatologi / kulit dan kelamin", 1
+"SUMATERA UTARA", "LABUHAN BATU UTARA", "Dermatologi / kulit dan kelamin", 1
+"SUMATERA UTARA", "LANGKAT", "Endokrinologi", 1
+"SUMATERA UTARA", "MANDAILING NATAL", "Dermatologi / kulit dan kelamin", 1
+"SUMATERA UTARA", "PADANG LAWAS", "Dermatologi / kulit dan kelamin", 1
+"SUMATERA UTARA", "PADANG LAWAS UTARA", "Dermatologi / kulit dan kelamin", 1
+"SUMATERA UTARA", "PADANG LAWAS UTARA", "Gastroenterologi dan hepatologi", 1
+"SUMATERA UTARA", "TAPANULI TENGAH", "Dermatologi / kulit dan kelamin", 1
+"SUMATERA UTARA", "TAPANULI UTARA", "Dermatologi / kulit dan kelamin", 1
+"SUMATERA UTARA", "TAPANULI UTARA", "Endokrinologi", 1
+"SUMATERA UTARA", "TAPANULI UTARA", "Gastroenterologi dan hepatologi", 1
+"SUMATERA UTARA", "TOBA SAMOSIR", "Gastroenterologi dan hepatologi", 1
+"YOGYAKARTA", "BANTUL", "Endokrinologi", 1
+"YOGYAKARTA", "BANTUL", "Gastroenterologi dan hepatologi", 1
+"YOGYAKARTA", "KULON PROGO", "Gastroenterologi dan hepatologi", 1
+"ACEH", "BENER MERIAH", "Dermatologi / kulit dan kelamin", 2
+"ACEH", "GAYO LUES", "Dermatologi / kulit dan kelamin", 2
+"ACEH", "KOTA LHOKSEUMAWE", "Dermatologi / kulit dan kelamin", 2
+"BALI", "BANGLI", "Dermatologi / kulit dan kelamin", 2
+"BALI", "BULELENG", "Dermatologi / kulit dan kelamin", 2
+"BALI", "GIANYAR", "Endokrinologi", 2
+"BALI", "JEMBRANA", "Dermatologi / kulit dan kelamin", 2
+"BALI", "KLUNGKUNG", "Dermatologi / kulit dan kelamin", 2
+"BANTEN", "KOTA CILEGON", "Endokrinologi", 2
+"BANTEN", "KOTA CILEGON", "Gastroenterologi dan hepatologi", 2
+"BANTEN", "KOTA SERANG", "Endokrinologi", 2
+"BANTEN", "KOTA SERANG", "Gastroenterologi dan hepatologi", 2
+"BANTEN", "PANDEGLANG", "Dermatologi / kulit dan kelamin", 2
+"GORONTALO", "BOALEMO", "Dermatologi / kulit dan kelamin", 2
+"GORONTALO", "GORONTALO", "Dermatologi / kulit dan kelamin", 2
+"GORONTALO", "KOTA GORONTALO", "Dermatologi / kulit dan kelamin", 2
+"JAMBI", "MERANGIN", "Dermatologi / kulit dan kelamin", 2
+"JAMBI", "SAROLANGUN", "Dermatologi / kulit dan kelamin", 2
+"JAWA BARAT", "KOTA BANJAR", "Dermatologi / kulit dan kelamin", 2
+"JAWA BARAT", "PURWAKARTA", "Gastroenterologi dan hepatologi", 2
+"JAWA TENGAH", "BANJARNEGARA", "Dermatologi / kulit dan kelamin", 2
+"JAWA TENGAH", "BATANG", "Endokrinologi", 2
+"JAWA TENGAH", "BATANG", "Gastroenterologi dan hepatologi", 2
+"JAWA TENGAH", "BLORA", "Dermatologi / kulit dan kelamin", 2
+"JAWA TENGAH", "BLORA", "Endokrinologi", 2
+"JAWA TENGAH", "BLORA", "Gastroenterologi dan hepatologi", 2
+"JAWA TENGAH", "BREBES", "Gastroenterologi dan hepatologi", 2
+"JAWA TENGAH", "KENDAL", "Endokrinologi", 2
+"JAWA TENGAH", "KLATEN", "Gastroenterologi dan hepatologi", 2
+"JAWA TENGAH", "KOTA TEGAL", "Endokrinologi", 2
+"JAWA TENGAH", "KUDUS", "Endokrinologi", 2
+"JAWA TENGAH", "MAGELANG", "Dermatologi / kulit dan kelamin", 2
+"JAWA TENGAH", "PEKALONGAN", "Endokrinologi", 2
+"JAWA TENGAH", "PEKALONGAN", "Gastroenterologi dan hepatologi", 2
+"JAWA TENGAH", "PEMALANG", "Endokrinologi", 2
+"JAWA TENGAH", "PEMALANG", "Gastroenterologi dan hepatologi", 2
+"JAWA TENGAH", "PURBALINGGA", "Endokrinologi", 2
+"JAWA TENGAH", "REMBANG", "Endokrinologi", 2
+"JAWA TENGAH", "SRAGEN", "Endokrinologi", 2
+"JAWA TENGAH", "SRAGEN", "Gastroenterologi dan hepatologi", 2
+"JAWA TENGAH", "TEMANGGUNG", "Dermatologi / kulit dan kelamin", 2
+"JAWA TENGAH", "WONOGIRI", "Gastroenterologi dan hepatologi", 2
+"JAWA TENGAH", "WONOSOBO", "Dermatologi / kulit dan kelamin", 2
+"JAWA TIMUR", "GRESIK", "Endokrinologi", 2
+"JAWA TIMUR", "JOMBANG", "Gastroenterologi dan hepatologi", 2
+"JAWA TIMUR", "KEDIRI", "Endokrinologi", 2
+"JAWA TIMUR", "KEDIRI", "Gastroenterologi dan hepatologi", 2
+"JAWA TIMUR", "KOTA BATU", "Gastroenterologi dan hepatologi", 2
+"JAWA TIMUR", "KOTA MADIUN", "Endokrinologi", 2
+"JAWA TIMUR", "KOTA MADIUN", "Gastroenterologi dan hepatologi", 2
+"JAWA TIMUR", "KOTA PROBOLINGGO", "Dermatologi / kulit dan kelamin", 2
+"JAWA TIMUR", "LAMONGAN", "Gastroenterologi dan hepatologi", 2
+"JAWA TIMUR", "LUMAJANG", "Gastroenterologi dan hepatologi", 2
+"JAWA TIMUR", "MADIUN", "Dermatologi / kulit dan kelamin", 2
+"JAWA TIMUR", "MALANG", "Gastroenterologi dan hepatologi", 2
+"JAWA TIMUR", "PASURUAN", "Endokrinologi", 2
+"JAWA TIMUR", "PASURUAN", "Gastroenterologi dan hepatologi", 2
+"JAWA TIMUR", "PONOROGO", "Endokrinologi", 2
+"JAWA TIMUR", "PONOROGO", "Gastroenterologi dan hepatologi", 2
+"JAWA TIMUR", "SUMENEP", "Dermatologi / kulit dan kelamin", 2
+"KALIMANTAN BARAT", "KETAPANG", "Dermatologi / kulit dan kelamin", 2
+"KALIMANTAN SELATAN", "BANJAR", "Dermatologi / kulit dan kelamin", 2
+"KALIMANTAN SELATAN", "KOTA BANJAR BARU", "Gastroenterologi dan hepatologi", 2
+"KALIMANTAN TENGAH", "KOTA PALANGKA RAYA", "Endokrinologi", 2
+"KALIMANTAN TIMUR", "KOTA BONTANG", "Endokrinologi", 2
+"KALIMANTAN TIMUR", "KUTAI KARTANEGARA", "Dermatologi / kulit dan kelamin", 2
+"KEPULAUAN BANGKA BELITUNG", "BANGKA", "Dermatologi / kulit dan kelamin", 2
+"KEPULAUAN BANGKA BELITUNG", "BANGKA TENGAH", "Dermatologi / kulit dan kelamin", 2
+"KEPULAUAN BANGKA BELITUNG", "KOTA PANGKAL PINANG", "Gastroenterologi dan hepatologi", 2
+"KEPULAUAN RIAU", "KARIMUN", "Dermatologi / kulit dan kelamin", 2
+"LAMPUNG", "LAMPUNG TENGAH", "Endokrinologi", 2
+"LAMPUNG", "LAMPUNG UTARA", "Dermatologi / kulit dan kelamin", 2
+"LAMPUNG", "PESAWARAN", "Dermatologi / kulit dan kelamin", 2
+"LAMPUNG", "PRINGSEWU", "Dermatologi / kulit dan kelamin", 2
+"MALUKU UTARA", "KOTA TIDORE KEPULAUAN", "Dermatologi / kulit dan kelamin", 2
+"NUSA TENGGARA BARAT", "LOMBOK TENGAH", "Endokrinologi", 2
+"NUSA TENGGARA BARAT", "LOMBOK TIMUR", "Gastroenterologi dan hepatologi", 2
+"NUSA TENGGARA TIMUR", "MANGGARAI BARAT", "Dermatologi / kulit dan kelamin", 2
+"PAPUA", "KOTA JAYAPURA", "Gastroenterologi dan hepatologi", 2
+"PAPUA BARAT DAYA", "KOTA SORONG", "Dermatologi / kulit dan kelamin", 2
+"RIAU", "INDRAGIRI HULU", "Dermatologi / kulit dan kelamin", 2
+"SULAWESI BARAT", "POLEWALI MANDAR", "Dermatologi / kulit dan kelamin", 2
+"SULAWESI SELATAN", "GOWA", "Dermatologi / kulit dan kelamin", 2
+"SULAWESI SELATAN", "JENEPONTO", "Dermatologi / kulit dan kelamin", 2
+"SULAWESI SELATAN", "MAROS", "Dermatologi / kulit dan kelamin", 2
+"SULAWESI SELATAN", "PANGKAJENE KEPULAUAN", "Dermatologi / kulit dan kelamin", 2
+"SULAWESI SELATAN", "PINRANG", "Dermatologi / kulit dan kelamin", 2
+"SULAWESI SELATAN", "TAKALAR", "Dermatologi / kulit dan kelamin", 2
+"SULAWESI SELATAN", "WAJO", "Dermatologi / kulit dan kelamin", 2
+"SULAWESI TENGAH", "KOTA PALU", "Endokrinologi", 2
+"SULAWESI TENGAH", "KOTA PALU", "Gastroenterologi dan hepatologi", 2
+"SULAWESI TENGGARA", "KOTA KENDARI", "Gastroenterologi dan hepatologi", 2
+"SULAWESI UTARA", "KOTA BITUNG", "Dermatologi / kulit dan kelamin", 2
+"SULAWESI UTARA", "KOTA TOMOHON", "Dermatologi / kulit dan kelamin", 2
+"SUMATERA BARAT", "KOTA PAYAKUMBUH", "Dermatologi / kulit dan kelamin", 2
+"SUMATERA BARAT", "KOTA SOLOK", "Dermatologi / kulit dan kelamin", 2
+"SUMATERA BARAT", "PASAMAN BARAT", "Dermatologi / kulit dan kelamin", 2
+"SUMATERA BARAT", "PESISIR SELATAN", "Dermatologi / kulit dan kelamin", 2
+"SUMATERA SELATAN", "LAHAT", "Dermatologi / kulit dan kelamin", 2
+"SUMATERA SELATAN", "MUARA ENIM", "Dermatologi / kulit dan kelamin", 2
+"SUMATERA SELATAN", "MUSI BANYUASIN", "Dermatologi / kulit dan kelamin", 2
+"SUMATERA SELATAN", "OGAN ILIR", "Dermatologi / kulit dan kelamin", 2
+"SUMATERA UTARA", "BATU BARA", "Dermatologi / kulit dan kelamin", 2
+"SUMATERA UTARA", "KOTA SIBOLGA", "Gastroenterologi dan hepatologi", 2
+"SUMATERA UTARA", "SERDANG BEDAGAI", "Dermatologi / kulit dan kelamin", 2
+"YOGYAKARTA", "GUNUNG KIDUL", "Dermatologi / kulit dan kelamin", 2
+"YOGYAKARTA", "GUNUNG KIDUL", "Endokrinologi", 2
+"YOGYAKARTA", "GUNUNG KIDUL", "Gastroenterologi dan hepatologi", 2
+"ACEH", "ACEH BESAR", "Dermatologi / kulit dan kelamin", 3
+"ACEH", "ACEH TENGAH", "Gastroenterologi dan hepatologi", 3
+"ACEH", "BIREUEN", "Dermatologi / kulit dan kelamin", 3
+"ACEH", "KOTA LHOKSEUMAWE", "Endokrinologi", 3
+"ACEH", "PIDIE", "Endokrinologi", 3
+"BANTEN", "LEBAK", "Dermatologi / kulit dan kelamin", 3
+"BANTEN", "SERANG", "Dermatologi / kulit dan kelamin", 3
+"JAWA BARAT", "BANDUNG", "Endokrinologi", 3
+"JAWA BARAT", "BOGOR", "Endokrinologi", 3
+"JAWA BARAT", "CIANJUR", "Dermatologi / kulit dan kelamin", 3
+"JAWA BARAT", "CIREBON", "Endokrinologi", 3
+"JAWA BARAT", "KARAWANG", "Endokrinologi", 3
+"JAWA BARAT", "KOTA BOGOR", "Endokrinologi", 3
+"JAWA BARAT", "KOTA CIMAHI", "Endokrinologi", 3
+"JAWA BARAT", "KOTA CIMAHI", "Gastroenterologi dan hepatologi", 3
+"JAWA BARAT", "MAJALENGKA", "Dermatologi / kulit dan kelamin", 3
+"JAWA BARAT", "SUMEDANG", "Dermatologi / kulit dan kelamin", 3
+"JAWA TENGAH", "BATANG", "Dermatologi / kulit dan kelamin", 3
+"JAWA TENGAH", "BOYOLALI", "Endokrinologi", 3
+"JAWA TENGAH", "BOYOLALI", "Gastroenterologi dan hepatologi", 3
+"JAWA TENGAH", "BREBES", "Endokrinologi", 3
+"JAWA TENGAH", "GROBOGAN", "Dermatologi / kulit dan kelamin", 3
+"JAWA TENGAH", "JEPARA", "Dermatologi / kulit dan kelamin", 3
+"JAWA TENGAH", "KARANGANYAR", "Dermatologi / kulit dan kelamin", 3
+"JAWA TENGAH", "KOTA MAGELANG", "Endokrinologi", 3
+"JAWA TENGAH", "KOTA TEGAL", "Dermatologi / kulit dan kelamin", 3
+"JAWA TENGAH", "PEKALONGAN", "Dermatologi / kulit dan kelamin", 3
+"JAWA TENGAH", "PURWOREJO", "Dermatologi / kulit dan kelamin", 3
+"JAWA TIMUR", "BANGKALAN", "Dermatologi / kulit dan kelamin", 3
+"JAWA TIMUR", "BONDOWOSO", "Dermatologi / kulit dan kelamin", 3
+"JAWA TIMUR", "GRESIK", "Gastroenterologi dan hepatologi", 3
+"JAWA TIMUR", "JOMBANG", "Endokrinologi", 3
+"JAWA TIMUR", "KOTA BATU", "Dermatologi / kulit dan kelamin", 3
+"JAWA TIMUR", "KOTA BLITAR", "Dermatologi / kulit dan kelamin", 3
+"JAWA TIMUR", "LUMAJANG", "Endokrinologi", 3
+"JAWA TIMUR", "NGANJUK", "Dermatologi / kulit dan kelamin", 3
+"JAWA TIMUR", "TUBAN", "Dermatologi / kulit dan kelamin", 3
+"KALIMANTAN BARAT", "KOTA PONTIANAK", "Endokrinologi", 3
+"KALIMANTAN BARAT", "KOTA SINGKAWANG", "Dermatologi / kulit dan kelamin", 3
+"KALIMANTAN SELATAN", "KOTA BANJAR BARU", "Endokrinologi", 3
+"KALIMANTAN TIMUR", "KOTA BALIKPAPAN", "Endokrinologi", 3
+"KALIMANTAN TIMUR", "KOTA SAMARINDA", "Endokrinologi", 3
+"KALIMANTAN UTARA", "KOTA TARAKAN", "Dermatologi / kulit dan kelamin", 3
+"KEPULAUAN BANGKA BELITUNG", "KOTA PANGKAL PINANG", "Dermatologi / kulit dan kelamin", 3
+"KEPULAUAN RIAU", "KOTA BATAM", "Endokrinologi", 3
+"KEPULAUAN RIAU", "KOTA BATAM", "Gastroenterologi dan hepatologi", 3
+"KEPULAUAN RIAU", "KOTA TANJUNG PINANG", "Dermatologi / kulit dan kelamin", 3
+"LAMPUNG", "KOTA BANDAR LAMPUNG", "Endokrinologi", 3
+"LAMPUNG", "KOTA BANDAR LAMPUNG", "Gastroenterologi dan hepatologi", 3
+"LAMPUNG", "TULANG BAWANG", "Dermatologi / kulit dan kelamin", 3
+"NUSA TENGGARA BARAT", "KOTA MATARAM", "Endokrinologi", 3
+"NUSA TENGGARA BARAT", "LOMBOK TIMUR", "Endokrinologi", 3
+"NUSA TENGGARA TIMUR", "KOTA KUPANG", "Endokrinologi", 3
+"PAPUA SELATAN", "MERAUKE", "Dermatologi / kulit dan kelamin", 3
+"RIAU", "KAMPAR", "Dermatologi / kulit dan kelamin", 3
+"RIAU", "KOTA DUMAI", "Dermatologi / kulit dan kelamin", 3
+"RIAU", "ROKAN HULU", "Dermatologi / kulit dan kelamin", 3
+"SULAWESI SELATAN", "KOTA PARE-PARE", "Dermatologi / kulit dan kelamin", 3
+"SULAWESI UTARA", "KOTA MANADO", "Gastroenterologi dan hepatologi", 3
+"SULAWESI UTARA", "MINAHASA UTARA", "Dermatologi / kulit dan kelamin", 3
+"SUMATERA BARAT", "KOTA BUKITTINGGI", "Dermatologi / kulit dan kelamin", 3
+"SUMATERA BARAT", "KOTA BUKITTINGGI", "Endokrinologi", 3
+"SUMATERA BARAT", "KOTA BUKITTINGGI", "Gastroenterologi dan hepatologi", 3
+"SUMATERA BARAT", "KOTA PARIAMAN", "Dermatologi / kulit dan kelamin", 3
+"SUMATERA SELATAN", "BANYUASIN", "Dermatologi / kulit dan kelamin", 3
+"SUMATERA SELATAN", "KOTA PRABUMULIH", "Dermatologi / kulit dan kelamin", 3
+"SUMATERA SELATAN", "OGAN KOMERING ULU", "Dermatologi / kulit dan kelamin", 3
+"SUMATERA UTARA", "ASAHAN", "Dermatologi / kulit dan kelamin", 3
+"SUMATERA UTARA", "DELI SERDANG", "Endokrinologi", 3
+"SUMATERA UTARA", "KARO", "Dermatologi / kulit dan kelamin", 3
+"SUMATERA UTARA", "KOTA SIBOLGA", "Endokrinologi", 3
+"SUMATERA UTARA", "KOTA TEBING TINGGI", "Dermatologi / kulit dan kelamin", 3
+"SUMATERA UTARA", "LANGKAT", "Dermatologi / kulit dan kelamin", 3
+"YOGYAKARTA", "KOTA YOGYAKARTA", "Endokrinologi", 3
+"YOGYAKARTA", "KULON PROGO", "Dermatologi / kulit dan kelamin", 3
+"ACEH", "KOTA BANDA ACEH", "Gastroenterologi dan hepatologi", 4
+"BANTEN", "KOTA SERANG", "Dermatologi / kulit dan kelamin", 4
+"BANTEN", "KOTA TANGERANG", "Endokrinologi", 4
+"BANTEN", "TANGERANG", "Endokrinologi", 4
+"BANTEN", "TANGERANG", "Gastroenterologi dan hepatologi", 4
+"JAMBI", "KOTA JAMBI", "Endokrinologi", 4
+"JAMBI", "KOTA JAMBI", "Gastroenterologi dan hepatologi", 4
+"JAWA BARAT", "GARUT", "Dermatologi / kulit dan kelamin", 4
+"JAWA BARAT", "INDRAMAYU", "Dermatologi / kulit dan kelamin", 4
+"JAWA BARAT", "KARAWANG", "Gastroenterologi dan hepatologi", 4
+"JAWA BARAT", "KOTA BOGOR", "Gastroenterologi dan hepatologi", 4
+"JAWA BARAT", "KOTA DEPOK", "Endokrinologi", 4
+"JAWA BARAT", "KUNINGAN", "Dermatologi / kulit dan kelamin", 4
+"JAWA BARAT", "PURWAKARTA", "Dermatologi / kulit dan kelamin", 4
+"JAWA TENGAH", "BANYUMAS", "Endokrinologi", 4
+"JAWA TENGAH", "DEMAK", "Dermatologi / kulit dan kelamin", 4
+"JAWA TENGAH", "KOTA SURAKARTA", "Endokrinologi", 4
+"JAWA TENGAH", "PURBALINGGA", "Dermatologi / kulit dan kelamin", 4
+"JAWA TENGAH", "SEMARANG", "Dermatologi / kulit dan kelamin", 4
+"JAWA TENGAH", "SRAGEN", "Dermatologi / kulit dan kelamin", 4
+"JAWA TENGAH", "SUKOHARJO", "Endokrinologi", 4
+"JAWA TENGAH", "WONOGIRI", "Dermatologi / kulit dan kelamin", 4
+"JAWA TIMUR", "BLITAR", "Dermatologi / kulit dan kelamin", 4
+"JAWA TIMUR", "KOTA KEDIRI", "Dermatologi / kulit dan kelamin", 4
+"JAWA TIMUR", "KOTA MADIUN", "Dermatologi / kulit dan kelamin", 4
+"JAWA TIMUR", "NGAWI", "Dermatologi / kulit dan kelamin", 4
+"JAWA TIMUR", "PONOROGO", "Dermatologi / kulit dan kelamin", 4
+"JAWA TIMUR", "PROBOLINGGO", "Dermatologi / kulit dan kelamin", 4
+"JAWA TIMUR", "SIDOARJO", "Gastroenterologi dan hepatologi", 4
+"KALIMANTAN SELATAN", "KOTA BANJARMASIN", "Endokrinologi", 4
+"KALIMANTAN TIMUR", "KOTA BONTANG", "Dermatologi / kulit dan kelamin", 4
+"LAMPUNG", "KOTA METRO", "Dermatologi / kulit dan kelamin", 4
+"MALUKU UTARA", "KOTA TERNATE", "Dermatologi / kulit dan kelamin", 4
+"NUSA TENGGARA BARAT", "KOTA MATARAM", "Gastroenterologi dan hepatologi", 4
+"RIAU", "KOTA PEKANBARU", "Endokrinologi", 4
+"SULAWESI BARAT", "MAMUJU", "Dermatologi / kulit dan kelamin", 4
+"SULAWESI SELATAN", "BONE", "Dermatologi / kulit dan kelamin", 4
+"SULAWESI SELATAN", "SIDENRENG RAPPANG", "Dermatologi / kulit dan kelamin", 4
+"SULAWESI UTARA", "KOTA MANADO", "Endokrinologi", 4
+"SUMATERA SELATAN", "OGAN KOMERING ULU TIMUR", "Dermatologi / kulit dan kelamin", 4
+"SUMATERA UTARA", "DELI SERDANG", "Gastroenterologi dan hepatologi", 4
+"SUMATERA UTARA", "KOTA PEMATANG SIANTAR", "Dermatologi / kulit dan kelamin", 4
+"ACEH", "PIDIE", "Dermatologi / kulit dan kelamin", 5
+"BALI", "BADUNG", "Endokrinologi", 5
+"BALI", "BADUNG", "Gastroenterologi dan hepatologi", 5
+"BALI", "KOTA DENPASAR", "Gastroenterologi dan hepatologi", 5
+"BALI", "TABANAN", "Dermatologi / kulit dan kelamin", 5
+"BANTEN", "KOTA TANGERANG SELATAN", "Endokrinologi", 5
+"BENGKULU", "KOTA BENGKULU", "Dermatologi / kulit dan kelamin", 5
+"JAWA BARAT", "BEKASI", "Gastroenterologi dan hepatologi", 5
+"JAWA BARAT", "BOGOR", "Gastroenterologi dan hepatologi", 5
+"JAWA BARAT", "KOTA SUKABUMI", "Dermatologi / kulit dan kelamin", 5
+"JAWA BARAT", "SUBANG", "Dermatologi / kulit dan kelamin", 5
+"JAWA TENGAH", "BANYUMAS", "Gastroenterologi dan hepatologi", 5
+"JAWA TENGAH", "BREBES", "Dermatologi / kulit dan kelamin", 5
+"JAWA TENGAH", "KLATEN", "Endokrinologi", 5
+"JAWA TENGAH", "KOTA MAGELANG", "Dermatologi / kulit dan kelamin", 5
+"JAWA TENGAH", "KOTA SALATIGA", "Dermatologi / kulit dan kelamin", 5
+"JAWA TENGAH", "PATI", "Dermatologi / kulit dan kelamin", 5
+"JAWA TENGAH", "PEMALANG", "Dermatologi / kulit dan kelamin", 5
+"JAWA TENGAH", "TEGAL", "Dermatologi / kulit dan kelamin", 5
+"JAWA TIMUR", "BOJONEGORO", "Dermatologi / kulit dan kelamin", 5
+"JAWA TIMUR", "KOTA MOJOKERTO", "Dermatologi / kulit dan kelamin", 5
+"JAWA TIMUR", "LAMONGAN", "Dermatologi / kulit dan kelamin", 5
+"JAWA TIMUR", "LUMAJANG", "Dermatologi / kulit dan kelamin", 5
+"JAWA TIMUR", "SIDOARJO", "Endokrinologi", 5
+"JAWA TIMUR", "SITUBONDO", "Dermatologi / kulit dan kelamin", 5
+"KALIMANTAN BARAT", "KOTA PONTIANAK", "Gastroenterologi dan hepatologi", 5
+"KALIMANTAN SELATAN", "KOTA BANJARMASIN", "Gastroenterologi dan hepatologi", 5
+"KALIMANTAN TENGAH", "KOTA PALANGKA RAYA", "Dermatologi / kulit dan kelamin", 5
+"KALIMANTAN TIMUR", "KOTA SAMARINDA", "Gastroenterologi dan hepatologi", 5
+"KALIMANTAN TIMUR", "KUTAI TIMUR", "Dermatologi / kulit dan kelamin", 5
+"MALUKU", "KOTA AMBON", "Dermatologi / kulit dan kelamin", 5
+"PAPUA", "KOTA JAYAPURA", "Dermatologi / kulit dan kelamin", 5
+"RIAU", "BENGKALIS", "Dermatologi / kulit dan kelamin", 5
+"SULAWESI SELATAN", "KOTA PALOPO", "Dermatologi / kulit dan kelamin", 5
+"SULAWESI UTARA", "MINAHASA", "Dermatologi / kulit dan kelamin", 5
+"SUMATERA SELATAN", "KOTA PALEMBANG", "Endokrinologi", 5
+"SUMATERA UTARA", "DELI SERDANG", "Dermatologi / kulit dan kelamin", 5
+"YOGYAKARTA", "KOTA YOGYAKARTA", "Gastroenterologi dan hepatologi", 5
+"ACEH", "KOTA BANDA ACEH", "Endokrinologi", 6
+"BANTEN", "KOTA CILEGON", "Dermatologi / kulit dan kelamin", 6
+"JAWA BARAT", "BANDUNG BARAT", "Dermatologi / kulit dan kelamin", 6
+"JAWA BARAT", "KOTA CIMAHI", "Dermatologi / kulit dan kelamin", 6
+"JAWA BARAT", "KOTA TASIKMALAYA", "Dermatologi / kulit dan kelamin", 6
+"JAWA BARAT", "SUKABUMI", "Dermatologi / kulit dan kelamin", 6
+"JAWA TENGAH", "BOYOLALI", "Dermatologi / kulit dan kelamin", 6
+"JAWA TENGAH", "CILACAP", "Dermatologi / kulit dan kelamin", 6
+"JAWA TENGAH", "KOTA PEKALONGAN", "Dermatologi / kulit dan kelamin", 6
+"JAWA TENGAH", "SUKOHARJO", "Gastroenterologi dan hepatologi", 6
+"JAWA TIMUR", "KEDIRI", "Dermatologi / kulit dan kelamin", 6
+"JAWA TIMUR", "MOJOKERTO", "Dermatologi / kulit dan kelamin", 6
+"JAWA TIMUR", "PASURUAN", "Dermatologi / kulit dan kelamin", 6
+"JAWA TIMUR", "TULUNGAGUNG", "Dermatologi / kulit dan kelamin", 6
+"KALIMANTAN SELATAN", "KOTA BANJAR BARU", "Dermatologi / kulit dan kelamin", 6
+"SUMATERA BARAT", "KOTA PADANG", "Endokrinologi", 6
+"BANTEN", "KOTA TANGERANG SELATAN", "Gastroenterologi dan hepatologi", 7
+"DKI JAKARTA", "KOTA JAKARTA UTARA", "Endokrinologi", 7
+"JAWA TENGAH", "KEBUMEN", "Dermatologi / kulit dan kelamin", 7
+"JAWA TENGAH", "KENDAL", "Dermatologi / kulit dan kelamin", 7
+"JAWA TENGAH", "KOTA SURAKARTA", "Gastroenterologi dan hepatologi", 7
+"JAWA TENGAH", "KUDUS", "Dermatologi / kulit dan kelamin", 7
+"JAWA TENGAH", "SUKOHARJO", "Dermatologi / kulit dan kelamin", 7
+"KALIMANTAN BARAT", "KOTA PONTIANAK", "Dermatologi / kulit dan kelamin", 7
+"LAMPUNG", "LAMPUNG TENGAH", "Dermatologi / kulit dan kelamin", 7
+"NUSA TENGGARA TIMUR", "KOTA KUPANG", "Dermatologi / kulit dan kelamin", 7
+"SULAWESI TENGAH", "KOTA PALU", "Dermatologi / kulit dan kelamin", 7
+"SULAWESI TENGGARA", "KOTA KENDARI", "Dermatologi / kulit dan kelamin", 7
+"SUMATERA BARAT", "KOTA PADANG", "Gastroenterologi dan hepatologi", 7
+"SUMATERA UTARA", "KOTA BINJAI", "Dermatologi / kulit dan kelamin", 7
+"YOGYAKARTA", "BANTUL", "Dermatologi / kulit dan kelamin", 7
+"YOGYAKARTA", "SLEMAN", "Gastroenterologi dan hepatologi", 7
+"BALI", "GIANYAR", "Dermatologi / kulit dan kelamin", 8
+"DKI JAKARTA", "KOTA JAKARTA BARAT", "Endokrinologi", 8
+"JAWA BARAT", "BEKASI", "Endokrinologi", 8
+"JAWA BARAT", "KOTA BEKASI", "Endokrinologi", 8
+"JAWA BARAT", "KOTA BEKASI", "Gastroenterologi dan hepatologi", 8
+"JAWA BARAT", "KOTA CIREBON", "Dermatologi / kulit dan kelamin", 8
+"JAWA TENGAH", "KLATEN", "Dermatologi / kulit dan kelamin", 8
+"JAWA TIMUR", "BANYUWANGI", "Dermatologi / kulit dan kelamin", 8
+"JAWA TIMUR", "JEMBER", "Dermatologi / kulit dan kelamin", 8
+"KALIMANTAN TIMUR", "KOTA SAMARINDA", "Dermatologi / kulit dan kelamin", 8
+"SUMATERA SELATAN", "KOTA PALEMBANG", "Gastroenterologi dan hepatologi", 8
+"ACEH", "KOTA BANDA ACEH", "Dermatologi / kulit dan kelamin", 9
+"BALI", "KOTA DENPASAR", "Endokrinologi", 9
+"BANTEN", "KOTA TANGERANG", "Gastroenterologi dan hepatologi", 9
+"DKI JAKARTA", "KOTA JAKARTA UTARA", "Gastroenterologi dan hepatologi", 9
+"JAWA BARAT", "BANDUNG", "Dermatologi / kulit dan kelamin", 9
+"JAWA BARAT", "KOTA DEPOK", "Gastroenterologi dan hepatologi", 9
+"JAWA TENGAH", "KOTA SEMARANG", "Endokrinologi", 9
+"JAWA TIMUR", "KOTA MALANG", "Endokrinologi", 9
+"JAWA TIMUR", "KOTA MALANG", "Gastroenterologi dan hepatologi", 9
+"NUSA TENGGARA BARAT", "KOTA MATARAM", "Dermatologi / kulit dan kelamin", 9
+"RIAU", "KOTA PEKANBARU", "Gastroenterologi dan hepatologi", 9
+"SULAWESI UTARA", "KOTA MANADO", "Dermatologi / kulit dan kelamin", 9
+"YOGYAKARTA", "SLEMAN", "Endokrinologi", 9
+"JAMBI", "KOTA JAMBI", "Dermatologi / kulit dan kelamin", 10
+"JAWA BARAT", "CIREBON", "Dermatologi / kulit dan kelamin", 10
+"JAWA TIMUR", "JOMBANG", "Dermatologi / kulit dan kelamin", 10
+"KALIMANTAN TIMUR", "KOTA BALIKPAPAN", "Dermatologi / kulit dan kelamin", 10
+"YOGYAKARTA", "KOTA YOGYAKARTA", "Dermatologi / kulit dan kelamin", 10
+"BALI", "BADUNG", "Dermatologi / kulit dan kelamin", 11
+"JAWA BARAT", "KOTA BANDUNG", "Gastroenterologi dan hepatologi", 11
+"JAWA TENGAH", "BANYUMAS", "Dermatologi / kulit dan kelamin", 11
+"JAWA TENGAH", "KOTA SEMARANG", "Gastroenterologi dan hepatologi", 11
+"JAWA TIMUR", "GRESIK", "Dermatologi / kulit dan kelamin", 11
+"KALIMANTAN SELATAN", "KOTA BANJARMASIN", "Dermatologi / kulit dan kelamin", 11
+"LAMPUNG", "KOTA BANDAR LAMPUNG", "Dermatologi / kulit dan kelamin", 11
+"DKI JAKARTA", "KOTA JAKARTA BARAT", "Gastroenterologi dan hepatologi", 12
+"DKI JAKARTA", "KOTA JAKARTA PUSAT", "Endokrinologi", 12
+"SULAWESI SELATAN", "KOTA MAKASSAR", "Gastroenterologi dan hepatologi", 12
+"DKI JAKARTA", "KOTA JAKARTA SELATAN", "Endokrinologi", 13
+"DKI JAKARTA", "KOTA JAKARTA TIMUR", "Gastroenterologi dan hepatologi", 14
+"JAWA BARAT", "KOTA BANDUNG", "Endokrinologi", 14
+"JAWA TIMUR", "MALANG", "Dermatologi / kulit dan kelamin", 14
+"KEPULAUAN RIAU", "KOTA BATAM", "Dermatologi / kulit dan kelamin", 14
+"SUMATERA BARAT", "KOTA PADANG", "Dermatologi / kulit dan kelamin", 14
+"BANTEN", "TANGERANG", "Dermatologi / kulit dan kelamin", 16
+"DKI JAKARTA", "KOTA JAKARTA PUSAT", "Gastroenterologi dan hepatologi", 16
+"JAWA BARAT", "KARAWANG", "Dermatologi / kulit dan kelamin", 16
+"JAWA TENGAH", "KOTA SURAKARTA", "Dermatologi / kulit dan kelamin", 16
+"JAWA TIMUR", "KOTA MALANG", "Dermatologi / kulit dan kelamin", 16
+"SULAWESI SELATAN", "KOTA MAKASSAR", "Endokrinologi", 16
+"SUMATERA UTARA", "KOTA MEDAN", "Endokrinologi", 16
+"BALI", "KOTA DENPASAR", "Dermatologi / kulit dan kelamin", 17
+"DKI JAKARTA", "KOTA JAKARTA TIMUR", "Endokrinologi", 17
+"JAWA BARAT", "KOTA BOGOR", "Dermatologi / kulit dan kelamin", 17
+"JAWA TIMUR", "SIDOARJO", "Dermatologi / kulit dan kelamin", 17
+"SUMATERA UTARA", "KOTA MEDAN", "Gastroenterologi dan hepatologi", 17
+"YOGYAKARTA", "SLEMAN", "Dermatologi / kulit dan kelamin", 17
+"DKI JAKARTA", "KOTA JAKARTA SELATAN", "Gastroenterologi dan hepatologi", 19
+"JAWA TIMUR", "KOTA SURABAYA", "Endokrinologi", 19
+"JAWA TIMUR", "KOTA SURABAYA", "Gastroenterologi dan hepatologi", 19
+"DKI JAKARTA", "KOTA JAKARTA BARAT", "Dermatologi / kulit dan kelamin", 20
+"DKI JAKARTA", "KOTA JAKARTA UTARA", "Dermatologi / kulit dan kelamin", 21
+"BANTEN", "KOTA TANGERANG SELATAN", "Dermatologi / kulit dan kelamin", 22
+"JAWA BARAT", "KOTA DEPOK", "Dermatologi / kulit dan kelamin", 22
+"SUMATERA SELATAN", "KOTA PALEMBANG", "Dermatologi / kulit dan kelamin", 22
+"BANTEN", "KOTA TANGERANG", "Dermatologi / kulit dan kelamin", 23
+"RIAU", "KOTA PEKANBARU", "Dermatologi / kulit dan kelamin", 23
+"DKI JAKARTA", "KOTA JAKARTA PUSAT", "Dermatologi / kulit dan kelamin", 24
+"JAWA BARAT", "BOGOR", "Dermatologi / kulit dan kelamin", 24
+"JAWA BARAT", "BEKASI", "Dermatologi / kulit dan kelamin", 26
+"DKI JAKARTA", "KOTA JAKARTA TIMUR", "Dermatologi / kulit dan kelamin", 28
+"JAWA BARAT", "KOTA BANDUNG", "Dermatologi / kulit dan kelamin", 28
+"SULAWESI SELATAN", "KOTA MAKASSAR", "Dermatologi / kulit dan kelamin", 28
+"JAWA TENGAH", "KOTA SEMARANG", "Dermatologi / kulit dan kelamin", 29
+"JAWA BARAT", "KOTA BEKASI", "Dermatologi / kulit dan kelamin", 37
+"DKI JAKARTA", "KOTA JAKARTA SELATAN", "Dermatologi / kulit dan kelamin", 41
+"SUMATERA UTARA", "KOTA MEDAN", "Dermatologi / kulit dan kelamin", 42
+"JAWA TIMUR", "KOTA SURABAYA", "Dermatologi / kulit dan kelamin", 45

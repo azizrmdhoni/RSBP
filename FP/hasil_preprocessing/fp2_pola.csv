@@ -1,0 +1,305 @@
+id,penyakit,nama_penyakit,frekuensi
+3bbb975689badfb48eea,(vertigo) paroymsal positional vertigo,(vertigo) Paroymsal Positional Vertigo,6
+a5399889791918dd2b58,(vertigo) paroymsal positional vertigo,(vertigo) Paroymsal Positional Vertigo,78
+820a7bfe69e0027f4cb6,(vertigo) paroymsal positional vertigo,(vertigo) Paroymsal Positional Vertigo,6
+00cf70f65686c9828c4f,(vertigo) paroymsal positional vertigo,(vertigo) Paroymsal Positional Vertigo,12
+64edc5616813f555c6e1,(vertigo) paroymsal positional vertigo,(vertigo) Paroymsal Positional Vertigo,6
+7439940ba619dbbc23b6,(vertigo) paroymsal positional vertigo,(vertigo) Paroymsal Positional Vertigo,6
+6c04719c31c057bcce9d,(vertigo) paroymsal positional vertigo,(vertigo) Paroymsal Positional Vertigo,6
+5e619fa7856fe50ee51b,acne,Acne,6
+482bdcb11999b16e0c95,acne,Acne,78
+3d8567388a29ab797c19,acne,Acne,12
+b73646f7103047961196,acne,Acne,12
+5e33d9bfde20ef71224b,acne,Acne,12
+c7f678aa49815769377a,aids,AIDS,12
+05042829f4c834454994,aids,AIDS,78
+9c6d59f023cba79b5778,aids,AIDS,12
+75b676bff79d84e978fa,aids,AIDS,6
+680b27b4736a1b538b93,aids,AIDS,12
+cd71eb9770524fc5a61f,alcoholic hepatitis,Alcoholic hepatitis,6
+941af0e0e016e760708c,alcoholic hepatitis,Alcoholic hepatitis,78
+7368ebf909636f731fd4,alcoholic hepatitis,Alcoholic hepatitis,6
+edd2c886b6e434024877,alcoholic hepatitis,Alcoholic hepatitis,6
+5b35c72ba13baef006be,alcoholic hepatitis,Alcoholic hepatitis,6
+49239eb736b68cc35b10,alcoholic hepatitis,Alcoholic hepatitis,6
+cfc4f1b739a5e5d78646,alcoholic hepatitis,Alcoholic hepatitis,6
+ee5bdaa074e102e3a487,alcoholic hepatitis,Alcoholic hepatitis,6
+62b0aa1eaea3c45c7c5c,allergy,Allergy,12
+a7d0b1bc3a516f18e25e,allergy,Allergy,72
+fdd3cd17d15ae81860f2,allergy,Allergy,12
+ba05d050c5266506f67e,allergy,Allergy,12
+4273dff112e20c60ab89,allergy,Allergy,12
+209b9fad494d18c52d59,arthritis,Arthritis,6
+6bee7622b8a23ebe5293,arthritis,Arthritis,90
+377f42dbff0dce64540a,arthritis,Arthritis,6
+2922d6f044afd4f97a55,arthritis,Arthritis,6
+797ed2251d2da48bc766,arthritis,Arthritis,6
+5cc06594b98b4518f8d2,arthritis,Arthritis,6
+6c5f35230d08ebe6c870,bronchial asthma,Bronchial Asthma,6
+6a33ca1577af0a537ca2,bronchial asthma,Bronchial Asthma,72
+411ff1c3b496740f8f7c,bronchial asthma,Bronchial Asthma,6
+327c42c527436d0d9f35,bronchial asthma,Bronchial Asthma,12
+d9e2dd465f018ed7e45f,bronchial asthma,Bronchial Asthma,6
+2a5e8104a39885fc7f7f,bronchial asthma,Bronchial Asthma,12
+212878cc9f8506d4fbfd,bronchial asthma,Bronchial Asthma,6
+000f149150eecbbe9f44,cervical spondylosis,Cervical spondylosis,12
+4864147dedcabd536fc7,cervical spondylosis,Cervical spondylosis,78
+926658a04e045f3fb53a,cervical spondylosis,Cervical spondylosis,6
+3546b4ae53649ea59dd1,cervical spondylosis,Cervical spondylosis,6
+67765b17fb4b9fc41918,cervical spondylosis,Cervical spondylosis,6
+99191948df93f09cf5a9,cervical spondylosis,Cervical spondylosis,12
+c8db70a92f7c178c6d0d,chicken pox,Chicken pox,6
+e8699ef9cfdf7327c962,chicken pox,Chicken pox,66
+9f1e903f3fa2bbb8a4a9,chicken pox,Chicken pox,6
+57be873502e93f0e4721,chicken pox,Chicken pox,6
+b39fe072cdbc278202e7,chicken pox,Chicken pox,6
+65e6ee4be4170b957b45,chicken pox,Chicken pox,6
+b2aaf76b20eb400160c2,chicken pox,Chicken pox,6
+e9cc3212912c6f7d8085,chicken pox,Chicken pox,6
+4bb00d3a9080b380ae22,chicken pox,Chicken pox,6
+c342e77c4e527e31809e,chicken pox,Chicken pox,6
+2afad6553a22e62c3f16,chronic cholestasis,Chronic cholestasis,6
+5d44d6c178c6b86b324e,chronic cholestasis,Chronic cholestasis,78
+be8d515910590b43a8f9,chronic cholestasis,Chronic cholestasis,6
+d0e6a3405aa23ff6a45d,chronic cholestasis,Chronic cholestasis,6
+11ba3b0ca2cc9d15e131,chronic cholestasis,Chronic cholestasis,6
+8d870b1002845e04b5b0,chronic cholestasis,Chronic cholestasis,6
+ef62f2e3c6f50f7b1627,chronic cholestasis,Chronic cholestasis,6
+7771366c1ac143406697,chronic cholestasis,Chronic cholestasis,6
+754261cdf4c5ec9edbbb,common cold,Common Cold,72
+8b98949e2902df60c19d,common cold,Common Cold,6
+852590ccd3715d006f5e,common cold,Common Cold,6
+ff4efd1823e10492af38,common cold,Common Cold,6
+add6e2e1179274df2bcc,common cold,Common Cold,6
+1e5a1c0d1d8686de7ff4,common cold,Common Cold,6
+ec1411b3b3a95a395af6,common cold,Common Cold,6
+ce4ba8597997bd71bce6,common cold,Common Cold,6
+a111055b53bb781a9777,common cold,Common Cold,6
+e501ed842c22eb864807,dengue,Dengue,6
+31e26bfd5d1dc3e18d9f,dengue,Dengue,66
+d5f6e2b89c38588912ea,dengue,Dengue,6
+98c3ba5cf60b7cfd8cff,dengue,Dengue,6
+d3eecb56b0739e135c5d,dengue,Dengue,6
+0318be2ed3ac65a06449,dengue,Dengue,6
+cd9ad5644fb81dd59578,dengue,Dengue,6
+193ba55b36025e8c938d,dengue,Dengue,6
+f1c67c3f66f8977eaa30,dengue,Dengue,6
+8357cece7f4327434f5c,dengue,Dengue,6
+3db1ef120127d73d9915,diabetes,Diabetes,6
+b0dbabd9f9eb8a6fd74c,diabetes,Diabetes,72
+ed628ab9014548a3a2de,diabetes,Diabetes,6
+7807fc67aaaa4ba8f1fc,diabetes,Diabetes,6
+6c6b0c83da5d63713ffa,diabetes,Diabetes,6
+e7c52d0eec10f37dea37,diabetes,Diabetes,6
+3eb2dda4c177139f6a3d,diabetes,Diabetes,6
+3352f70ee14ddcd73a58,diabetes,Diabetes,6
+38d8925bfa5925093cd7,diabetes,Diabetes,6
+e090acbb3556c5cbeb2f,dimorphic hemmorhoids(piles),Dimorphic hemmorhoids(piles),6
+ac19273c1510e930f5e9,dimorphic hemmorhoids(piles),Dimorphic hemmorhoids(piles),90
+c2f83ba4a84f58b543c3,dimorphic hemmorhoids(piles),Dimorphic hemmorhoids(piles),6
+69203fc9d80a61b38067,dimorphic hemmorhoids(piles),Dimorphic hemmorhoids(piles),6
+295906ac73f7f9e202a7,dimorphic hemmorhoids(piles),Dimorphic hemmorhoids(piles),6
+84ac3a7bd9e14124aefb,dimorphic hemmorhoids(piles),Dimorphic hemmorhoids(piles),6
+6a8e120ecaf2a2889df5,drug reaction,Drug Reaction,12
+856ba3d78dccd4c1c5ae,drug reaction,Drug Reaction,66
+8567985f55bc4c749dba,drug reaction,Drug Reaction,12
+1af039cd8ad2a724db0a,drug reaction,Drug Reaction,12
+b7d1a2710fe1677e8c1c,drug reaction,Drug Reaction,6
+8d759e752388aba2072a,drug reaction,Drug Reaction,12
+9034ad968e3ff3cd7420,fungal infection,Fungal infection,12
+f8a35f498e31dc8e37a2,fungal infection,Fungal infection,72
+599b22c8d9d35859a283,fungal infection,Fungal infection,12
+2cb69dc5850140b85549,fungal infection,Fungal infection,12
+529bc0c7b8a8e35a2de3,fungal infection,Fungal infection,12
+dc138087d2d8b957e466,gastroenteritis,Gastroenteritis,12
+37c26ed0c7577a89f888,gastroenteritis,Gastroenteritis,78
+0fed20082eaf8c3a8dc7,gastroenteritis,Gastroenteritis,12
+03dd863a9d54fd6652b5,gastroenteritis,Gastroenteritis,6
+948c35980cbce5c77e7d,gastroenteritis,Gastroenteritis,12
+5ad5c76e43f76f390fc3,gerd,GERD,12
+700719b08fbdd49845d2,gerd,GERD,66
+30e328adc1d5e69b4b00,gerd,GERD,12
+33168091404c7bc907f2,gerd,GERD,6
+7dac7ccca636da2e48cc,gerd,GERD,6
+3766d4140453a03e71c3,gerd,GERD,6
+9ee1e22ad4880a9cf4d6,gerd,GERD,12
+b2d58156ddd7db393e51,heart attack,Heart attack,12
+2a5b086b15f95082aace,heart attack,Heart attack,78
+6b56749e3b59ec7b8dee,heart attack,Heart attack,12
+88691c5f8d3fac10f7a0,heart attack,Heart attack,6
+aaa1b3489f1f6ac69683,heart attack,Heart attack,12
+0f2c77702d7a439c4619,hepatitis a,hepatitis A,6
+01ff7a7ce264d606129a,hepatitis a,hepatitis A,72
+bbb6a96a465c950f1d7f,hepatitis a,hepatitis A,6
+a2496f5daee3e12a3682,hepatitis a,hepatitis A,6
+5dcff8746527dfd4a2b7,hepatitis a,hepatitis A,6
+07a2055495fe48df709f,hepatitis a,hepatitis A,6
+da0623363650eda8911e,hepatitis a,hepatitis A,6
+a8570e49d6596c2bde5f,hepatitis a,hepatitis A,6
+262536494cb640f646fa,hepatitis a,hepatitis A,6
+01ba5b858729c704ea7a,hepatitis b,Hepatitis B,6
+f8b84932f55a16047a2a,hepatitis b,Hepatitis B,72
+b5a807c5e8fcbf95fedd,hepatitis b,Hepatitis B,6
+a34458f1911afc060d3a,hepatitis b,Hepatitis B,6
+e24a1a0988c61ef660c3,hepatitis b,Hepatitis B,6
+db0359bddb8a85660037,hepatitis b,Hepatitis B,6
+c63295284ae35dfa1de7,hepatitis b,Hepatitis B,6
+830a0e24938293c8dc99,hepatitis b,Hepatitis B,6
+881e208bd240039b35ea,hepatitis b,Hepatitis B,6
+b44f3f5c2ec329d47df4,hepatitis c,Hepatitis C,6
+544de729630e368c5142,hepatitis c,Hepatitis C,78
+6c4d7695f8820474fc71,hepatitis c,Hepatitis C,12
+617bbb0f05d537d9fc80,hepatitis c,Hepatitis C,6
+8fc1a2bd34d0da8d0f52,hepatitis c,Hepatitis C,6
+7f2736b8ccce069c9495,hepatitis c,Hepatitis C,6
+d6e5916a22cba84e9f0d,hepatitis c,Hepatitis C,6
+eb33054200730fd8e81c,hepatitis d,Hepatitis D,6
+5b1a5727f3d5dc539323,hepatitis d,Hepatitis D,66
+b6e555c4eba673028853,hepatitis d,Hepatitis D,6
+e603b6cfadf225213184,hepatitis d,Hepatitis D,6
+068d4dd0e54f28cae320,hepatitis d,Hepatitis D,6
+9423e439fc2aa1884c8f,hepatitis d,Hepatitis D,6
+269844bdc0f22bd6aaf1,hepatitis d,Hepatitis D,6
+2d828e6dc67e28e91940,hepatitis d,Hepatitis D,6
+2c0e5e2fb2fec24884b2,hepatitis d,Hepatitis D,6
+080cb1569cee0a5176c1,hepatitis d,Hepatitis D,6
+91b8f2046994d70657cf,hepatitis e,Hepatitis E,6
+a29a4ad382bed7180781,hepatitis e,Hepatitis E,72
+fe0e99bdda6c63178245,hepatitis e,Hepatitis E,6
+276d6259c5715d1671f1,hepatitis e,Hepatitis E,6
+4f62d24ee6058bfc8fc8,hepatitis e,Hepatitis E,6
+34fe1dd1c9e7fe0c8bb8,hepatitis e,Hepatitis E,6
+b504f602e7816c033020,hepatitis e,Hepatitis E,6
+cd471b2d9a9da178509b,hepatitis e,Hepatitis E,6
+6d464211322a7100c7a0,hepatitis e,Hepatitis E,6
+be08bb20be3f0365c01f,hypertension,Hypertension,6
+631f4fac285806a7179b,hypertension,Hypertension,72
+fede360d6c54d26c7f44,hypertension,Hypertension,6
+31915cfe9a8efe90397d,hypertension,Hypertension,12
+2c89f6d1f40e367b4861,hypertension,Hypertension,12
+71e174b1c135c59545d1,hypertension,Hypertension,12
+53fcd707b2ab60ce04bc,hyperthyroidism,Hyperthyroidism,6
+9eadc659ea8677bbd3e3,hyperthyroidism,Hyperthyroidism,72
+5a2e015d7a6df36a67ce,hyperthyroidism,Hyperthyroidism,6
+c6e20d3dad7c1b60e288,hyperthyroidism,Hyperthyroidism,6
+fd462c7e9da749e9d878,hyperthyroidism,Hyperthyroidism,6
+2c17d84fca00a614b90e,hyperthyroidism,Hyperthyroidism,6
+00c1566c5bdad7d12125,hyperthyroidism,Hyperthyroidism,6
+f2ce93264f6eb749d52d,hyperthyroidism,Hyperthyroidism,6
+aea346ebc8bd4c1417bd,hyperthyroidism,Hyperthyroidism,6
+cfe188fe399da707fee0,hypoglycemia,Hypoglycemia,6
+434930afe39f4894ffa2,hypoglycemia,Hypoglycemia,72
+7c3a9e4ec40cf7e1de78,hypoglycemia,Hypoglycemia,6
+c95be58c32a715fbcc53,hypoglycemia,Hypoglycemia,6
+d858223cf584069dd22a,hypoglycemia,Hypoglycemia,6
+7dd7aa97c279f93a7a1a,hypoglycemia,Hypoglycemia,6
+9cdb2a244588e23d127d,hypoglycemia,Hypoglycemia,6
+31f030776672be3be621,hypoglycemia,Hypoglycemia,6
+0da85b8f891a6d14fe9c,hypoglycemia,Hypoglycemia,6
+cd76406d70ec57844034,hypothyroidism,Hypothyroidism,6
+001daed55827181b1f76,hypothyroidism,Hypothyroidism,72
+6285163d709efbfea7c9,hypothyroidism,Hypothyroidism,6
+7ce762abba77b90bf006,hypothyroidism,Hypothyroidism,6
+3d33fa779a88c95282de,hypothyroidism,Hypothyroidism,6
+1fec33e2ac80aea00292,hypothyroidism,Hypothyroidism,12
+5970df7de9a6c27cfe07,hypothyroidism,Hypothyroidism,6
+ff80626b8d9b5e4cec83,hypothyroidism,Hypothyroidism,6
+5cddad797125d55896a6,impetigo,Impetigo,6
+99159407486dc7dbfe58,impetigo,Impetigo,78
+48ed9efafbd0e5385dd9,impetigo,Impetigo,6
+b088dd585f41a882a8b1,impetigo,Impetigo,6
+1468b9df620ac8188280,impetigo,Impetigo,18
+8126d9cce2d5fec09be9,impetigo,Impetigo,6
+0ba8bb80e212b39f31a6,jaundice,Jaundice,6
+0ed337ad3610a6a7704e,jaundice,Jaundice,72
+7fba1fa897a25b9bd531,jaundice,Jaundice,6
+4bb628231bf6df0b31c9,jaundice,Jaundice,6
+a2ca420c31fda29f749d,jaundice,Jaundice,6
+b4d7293ccd805d8a6a34,jaundice,Jaundice,6
+a163e6b748e6408fc6cb,jaundice,Jaundice,6
+6756949886ff3740acdb,jaundice,Jaundice,6
+291cb47ebfbbe4be7e8c,jaundice,Jaundice,6
+1af7f15e797a2d1afd33,malaria,Malaria,6
+3510cbd265642316668d,malaria,Malaria,72
+8793ca17b8bc92f9b4bf,malaria,Malaria,6
+6a2141e96bc040e22ab9,malaria,Malaria,6
+06d940e27bac683ef207,malaria,Malaria,6
+84a34625cac1f95c8b6b,malaria,Malaria,6
+88eb5d337b5a542d0922,malaria,Malaria,12
+b1477b164bb25500243b,malaria,Malaria,6
+e05c2ec7a3146a66b5eb,migraine,Migraine,6
+758c8fdf6cbfbe18ca12,migraine,Migraine,66
+40966c97c893964265ff,migraine,Migraine,6
+c3de86b8d4a9650b8774,migraine,Migraine,6
+57e16ea1348dd78442c1,migraine,Migraine,6
+9f813d3e51f37f6d5041,migraine,Migraine,6
+82d60a74855c851555e2,migraine,Migraine,6
+85081ee23342542e77a1,migraine,Migraine,6
+a4ecf469e7eaad381f2d,migraine,Migraine,6
+856558f364a4f9d28908,migraine,Migraine,6
+b67963829e223eac2aca,osteoarthristis,Osteoarthristis,6
+193d19f4faaef186acb0,osteoarthristis,Osteoarthristis,84
+eba496b595aec7aca3e2,osteoarthristis,Osteoarthristis,6
+0a8e498aad26a1beb7e4,osteoarthristis,Osteoarthristis,6
+5480b7a34d9dc8704e0b,osteoarthristis,Osteoarthristis,6
+dc0853266321c53a417b,osteoarthristis,Osteoarthristis,6
+0466b0dd1488e3a1138d,osteoarthristis,Osteoarthristis,6
+b71dfd56f5ff0594b35a,paralysis (brain hemorrhage),Paralysis (brain hemorrhage),12
+5380725450d5c484baec,paralysis (brain hemorrhage),Paralysis (brain hemorrhage),78
+acbf4eaefb6be8b550af,paralysis (brain hemorrhage),Paralysis (brain hemorrhage),12
+8cc829dadcdc89ab892e,paralysis (brain hemorrhage),Paralysis (brain hemorrhage),12
+8184d029ce4c97f5ca5e,paralysis (brain hemorrhage),Paralysis (brain hemorrhage),6
+a524f75db6f5d6c2086b,peptic ulcer diseae,Peptic ulcer diseae,6
+93a56f67349dfafd458e,peptic ulcer diseae,Peptic ulcer diseae,72
+6d0702064c06edc3fb6f,peptic ulcer diseae,Peptic ulcer diseae,6
+02169c60d6b1bf7a5eef,peptic ulcer diseae,Peptic ulcer diseae,12
+9700dfdac4a29d560d95,peptic ulcer diseae,Peptic ulcer diseae,6
+245b0f151f901e249b0c,peptic ulcer diseae,Peptic ulcer diseae,12
+c2fa6445718e02255141,peptic ulcer diseae,Peptic ulcer diseae,6
+2e5b71f78d969a7b447f,pneumonia,Pneumonia,6
+1d4e6ae4bfba03202520,pneumonia,Pneumonia,72
+1ec123cc7679b1b231b3,pneumonia,Pneumonia,6
+88a7fe6d85d384f41dee,pneumonia,Pneumonia,6
+5877e9973083b2e09f6a,pneumonia,Pneumonia,6
+699b75c0650c952ed499,pneumonia,Pneumonia,6
+3bcd364827b6119340b3,pneumonia,Pneumonia,6
+c109d1f5ec72cdd5c5f5,pneumonia,Pneumonia,6
+aed76c8728bf04a25074,pneumonia,Pneumonia,6
+53c0145d07f1ffc33ad6,psoriasis,Psoriasis,6
+d761e76c9c63e07e6873,psoriasis,Psoriasis,84
+d067940d3e3dd0c51030,psoriasis,Psoriasis,6
+4d33f0f3cf8c9b1b6d25,psoriasis,Psoriasis,6
+12a45675520741373a69,psoriasis,Psoriasis,6
+5ce64b22058fbeef8815,psoriasis,Psoriasis,6
+25f8033e82187192322b,psoriasis,Psoriasis,6
+4206fc8a9ae5c2282178,tuberculosis,Tuberculosis,72
+6e79d0a676dbc40c91c3,tuberculosis,Tuberculosis,6
+fd61ecdcd813b941379c,tuberculosis,Tuberculosis,6
+19c92037e48164abfaa7,tuberculosis,Tuberculosis,6
+b6cec1643c54b638f905,tuberculosis,Tuberculosis,6
+647f5fc9575646656d2f,tuberculosis,Tuberculosis,6
+4563d3096a3450dca15d,tuberculosis,Tuberculosis,6
+f0048dfee65617885b30,tuberculosis,Tuberculosis,6
+1e0d4f0b01b2a6091f73,tuberculosis,Tuberculosis,6
+c702e5b98e53696689c7,typhoid,Typhoid,6
+8495479c9b57d93c1558,typhoid,Typhoid,72
+014ebd1430186214b3ab,typhoid,Typhoid,6
+f45b4624160794ab0b69,typhoid,Typhoid,6
+d5ecafcb229ff2b1299a,typhoid,Typhoid,6
+2a5016489c9d15850822,typhoid,Typhoid,6
+24e3989819c591bbfc21,typhoid,Typhoid,6
+bbb75f0708f48b32dbdf,typhoid,Typhoid,6
+f8aa74c3238c73060bf3,typhoid,Typhoid,6
+7a8500b87bf812fadec2,urinary tract infection,Urinary tract infection,18
+cba63d12c2f9a5ff4bf1,urinary tract infection,Urinary tract infection,78
+a3a45a8ba33c3e73a22d,urinary tract infection,Urinary tract infection,6
+19afa978ce16dab407ec,urinary tract infection,Urinary tract infection,12
+b1eb768f017803411204,urinary tract infection,Urinary tract infection,6
+58c71e7e1cee30c585eb,varicose veins,Varicose veins,6
+96387e2e3a2d96a16fd4,varicose veins,Varicose veins,72
+2a7f48327813bf58a5eb,varicose veins,Varicose veins,12
+b3e5ebea3c98a9797054,varicose veins,Varicose veins,6
+a09f18e6cf65858dcf80,varicose veins,Varicose veins,6
+834f5861054b96e006a9,varicose veins,Varicose veins,6
+dd6ec30cb246c8d2291f,varicose veins,Varicose veins,6
+e44e26c7663b12dd756c,varicose veins,Varicose veins,6

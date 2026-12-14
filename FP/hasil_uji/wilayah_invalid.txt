@@ -1,0 +1,2 @@
+﻿gejala_masukan, id_pola, pola_gejala, gejala_cocok, kandidat_penyakit, skor_jaccard, spesialisasi, layanan, provinsi, kota_kabupaten_pilihan, kota_kabupaten_tujuan, rumah_sakit, status
+["skin rash", "pus filled pimples", "blackheads", "scurring"], "482bdcb11999b16e0c95", ["blackheads", "pus filled pimples", "scurring", "skin rash"], ["skin rash", "pus filled pimples", "blackheads", "scurring"], "Acne", 1.0, "Dermatologi", "Dermatologi / kulit dan kelamin", "JAWA TIMUR", "KOTA SIDOARJO", NULL, NULL, "Wilayah tidak valid"

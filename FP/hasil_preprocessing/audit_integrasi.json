@@ -1,0 +1,19 @@
+{
+  "rumah_sakit_mentah": 3304,
+  "rumah_sakit_dikeluarkan": 1,
+  "rumah_sakit_valid": 3303,
+  "nilai_numerik_tidak_valid": 0,
+  "provinsi": 38,
+  "kota_kabupaten": 513,
+  "observasi": 4920,
+  "penyakit": 41,
+  "pola_unik": 304,
+  "gejala_unik": 131,
+  "relasi_pola_gejala": 2325,
+  "pemetaan_csv": 41,
+  "pemetaan_penyakit_aktif": 6,
+  "pemetaan_layanan_aktif": 3,
+  "rumah_sakit_dengan_layanan": 3288,
+  "layanan": 316,
+  "relasi_menyediakan": 180545
+}

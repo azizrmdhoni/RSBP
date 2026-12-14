@@ -1,0 +1,12 @@
+﻿pola_dimuat
+304
+asosiasi_pola_gejala
+2325
+pemetaan_penyakit
+6
+layanan
+316
+pemetaan_layanan
+3
+fakta_layanan
+180545

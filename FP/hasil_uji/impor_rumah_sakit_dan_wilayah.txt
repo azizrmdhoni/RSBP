@@ -1,0 +1,4 @@
+﻿jumlah_baris
+3303
+dimuat
+3303

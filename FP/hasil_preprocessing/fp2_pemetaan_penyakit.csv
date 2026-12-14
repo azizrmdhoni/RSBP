@@ -1,0 +1,42 @@
+penyakit,nama_penyakit_csv,spesialisasi,nama_spesialisasi,status,referensi,sumber_csv
+drug reaction,Drug Reaction,allergist,Allergist,perlu_review,,https://www.kaggle.com/datasets/ebrahimelgazar/doctor-specialist-recommendation-system/data
+allergy,Allergy,allergist,Allergist,perlu_review,,https://www.kaggle.com/datasets/ebrahimelgazar/doctor-specialist-recommendation-system/data
+hypertension,Hypertension,cardiologist,Cardiologist,perlu_review,,https://www.kaggle.com/datasets/ebrahimelgazar/doctor-specialist-recommendation-system/data
+heart attack,Heart attack,cardiologist,Cardiologist,perlu_review,,https://www.kaggle.com/datasets/ebrahimelgazar/doctor-specialist-recommendation-system/data
+psoriasis,Psoriasis,dermatologist,Dermatologi,rujukan_pustaka,https://www.aad.org/public/diseases/psoriasis/treatment/treatment,https://www.kaggle.com/datasets/ebrahimelgazar/doctor-specialist-recommendation-system/data
+chicken pox,Chicken pox,dermatologist,Dermatologi,perlu_review,,https://www.kaggle.com/datasets/ebrahimelgazar/doctor-specialist-recommendation-system/data
+acne,Acne,dermatologist,Dermatologi,rujukan_pustaka,https://www.aad.org/public/diseases/acne/derm-treat/treat,https://www.kaggle.com/datasets/ebrahimelgazar/doctor-specialist-recommendation-system/data
+impetigo,Impetigo,dermatologist,Dermatologi,rujukan_pustaka,https://www.aad.org/public/diseases/a-z/impetigo-treatment,https://www.kaggle.com/datasets/ebrahimelgazar/doctor-specialist-recommendation-system/data
+fungal infection,Fungal infection,dermatologist,Dermatologi,perlu_review,,https://www.kaggle.com/datasets/ebrahimelgazar/doctor-specialist-recommendation-system/data
+hypothyroidism,Hypothyroidism,endocrinologist,Endokrinologi,perlu_review,,https://www.kaggle.com/datasets/ebrahimelgazar/doctor-specialist-recommendation-system/data
+diabetes,Diabetes,endocrinologist,Endokrinologi,perlu_review,,https://www.kaggle.com/datasets/ebrahimelgazar/doctor-specialist-recommendation-system/data
+hypoglycemia,Hypoglycemia,endocrinologist,Endokrinologi,perlu_review,,https://www.kaggle.com/datasets/ebrahimelgazar/doctor-specialist-recommendation-system/data
+hyperthyroidism,Hyperthyroidism,endocrinologist,Endokrinologi,rujukan_pustaka,https://www.thyroid.org/hyperthyroidism/,https://www.kaggle.com/datasets/ebrahimelgazar/doctor-specialist-recommendation-system/data
+gerd,GERD,gastroenterologist,Gastroenterologi,rujukan_pustaka,https://gi.org/guidelines/gerd/,https://www.kaggle.com/datasets/ebrahimelgazar/doctor-specialist-recommendation-system/data
+peptic ulcer diseae,Peptic ulcer diseae,gastroenterologist,Gastroenterologi,rujukan_pustaka,https://gi.org/guidelines/peptic-ulcer-disease/,https://www.kaggle.com/datasets/ebrahimelgazar/doctor-specialist-recommendation-system/data
+jaundice,Jaundice,gastroenterologist,Gastroenterologi,perlu_review,,https://www.kaggle.com/datasets/ebrahimelgazar/doctor-specialist-recommendation-system/data
+dimorphic hemmorhoids(piles),Dimorphic hemmorhoids(piles),gastroenterologist,Gastroenterologi,perlu_review,,https://www.kaggle.com/datasets/ebrahimelgazar/doctor-specialist-recommendation-system/data
+gastroenteritis,Gastroenteritis,gastroenterologist,Gastroenterologi,perlu_review,,https://www.kaggle.com/datasets/ebrahimelgazar/doctor-specialist-recommendation-system/data
+urinary tract infection,Urinary tract infection,gynecologist,Gynecologist,perlu_review,,https://www.kaggle.com/datasets/ebrahimelgazar/doctor-specialist-recommendation-system/data
+chronic cholestasis,Chronic cholestasis,hepatologist,Hepatologist,perlu_review,,https://www.kaggle.com/datasets/ebrahimelgazar/doctor-specialist-recommendation-system/data
+hepatitis a,hepatitis A,hepatologist,Hepatologist,perlu_review,,https://www.kaggle.com/datasets/ebrahimelgazar/doctor-specialist-recommendation-system/data
+hepatitis b,Hepatitis B,hepatologist,hepatologist,perlu_review,,https://www.kaggle.com/datasets/ebrahimelgazar/doctor-specialist-recommendation-system/data
+hepatitis c,Hepatitis C,hepatologist,Hepatologist,perlu_review,,https://www.kaggle.com/datasets/ebrahimelgazar/doctor-specialist-recommendation-system/data
+hepatitis e,Hepatitis E,hepatologist,Hepatologist,perlu_review,,https://www.kaggle.com/datasets/ebrahimelgazar/doctor-specialist-recommendation-system/data
+hepatitis d,Hepatitis D,hepatologist,Hepatologist,perlu_review,,https://www.kaggle.com/datasets/ebrahimelgazar/doctor-specialist-recommendation-system/data
+alcoholic hepatitis,Alcoholic hepatitis,hepatologist,Hepatologist,perlu_review,,https://www.kaggle.com/datasets/ebrahimelgazar/doctor-specialist-recommendation-system/data
+malaria,Malaria,internal medicine,Internal Medicine,perlu_review,,https://www.kaggle.com/datasets/ebrahimelgazar/doctor-specialist-recommendation-system/data
+dengue,Dengue,internal medicine,Internal Medicine,perlu_review,,https://www.kaggle.com/datasets/ebrahimelgazar/doctor-specialist-recommendation-system/data
+migraine,Migraine,neurologist,Neurologist,perlu_review,,https://www.kaggle.com/datasets/ebrahimelgazar/doctor-specialist-recommendation-system/data
+cervical spondylosis,Cervical spondylosis,neurologist,Neurologist,perlu_review,,https://www.kaggle.com/datasets/ebrahimelgazar/doctor-specialist-recommendation-system/data
+paralysis (brain hemorrhage),Paralysis (brain hemorrhage),neurologist,Neurologist,perlu_review,,https://www.kaggle.com/datasets/ebrahimelgazar/doctor-specialist-recommendation-system/data
+aids,AIDS,osteopathic,Osteopathic,perlu_review,,https://www.kaggle.com/datasets/ebrahimelgazar/doctor-specialist-recommendation-system/data
+(vertigo) paroymsal positional vertigo,(vertigo) Paroymsal Positional Vertigo,otolaryngologist,Otolaryngologist,perlu_review,,https://www.kaggle.com/datasets/ebrahimelgazar/doctor-specialist-recommendation-system/data
+common cold,Common Cold,otolaryngologist,Otolaryngologist,perlu_review,,https://www.kaggle.com/datasets/ebrahimelgazar/doctor-specialist-recommendation-system/data
+typhoid,Typhoid,pediatrician,Pediatrician,perlu_review,,https://www.kaggle.com/datasets/ebrahimelgazar/doctor-specialist-recommendation-system/data
+varicose veins,Varicose veins,phlebologist,Phlebologist,perlu_review,,https://www.kaggle.com/datasets/ebrahimelgazar/doctor-specialist-recommendation-system/data
+bronchial asthma,Bronchial Asthma,pulmonologist,Pulmonologist,perlu_review,,https://www.kaggle.com/datasets/ebrahimelgazar/doctor-specialist-recommendation-system/data
+pneumonia,Pneumonia,pulmonologist,Pulmonologist,perlu_review,,https://www.kaggle.com/datasets/ebrahimelgazar/doctor-specialist-recommendation-system/data
+osteoarthristis,Osteoarthristis,rheumatology,Rheumatology,perlu_review,,https://www.kaggle.com/datasets/ebrahimelgazar/doctor-specialist-recommendation-system/data
+arthritis,Arthritis,rheumatology,Rheumatology,perlu_review,,https://www.kaggle.com/datasets/ebrahimelgazar/doctor-specialist-recommendation-system/data
+tuberculosis,Tuberculosis,tuberculosis,Tuberculosis,perlu_review,,https://www.kaggle.com/datasets/ebrahimelgazar/doctor-specialist-recommendation-system/data

@@ -1,0 +1,4 @@
+﻿rumah_sakit, kota_kabupaten, provinsi, relasi_rujukan_lama, penyakit, pola, observasi, gejala, layanan, fakta_layanan, pemetaan_graf, pemetaan_aktif
+3303, 513, 38, 0, 41, 304, 4920, 131, 316, 180545, 6, 6
+anomali_lokasi
+0

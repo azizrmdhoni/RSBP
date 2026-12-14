@@ -1,0 +1,2 @@
+﻿gejala_masukan, id_pola, pola_gejala, gejala_cocok, kandidat_penyakit, skor_jaccard, spesialisasi, layanan, provinsi, kota_kabupaten_pilihan, kota_kabupaten_tujuan, rumah_sakit, status
+[], NULL, NULL, NULL, NULL, NULL, NULL, NULL, "JAWA TIMUR", "KOTA SURABAYA", NULL, NULL, "Tidak ada pola yang memenuhi ambang"
